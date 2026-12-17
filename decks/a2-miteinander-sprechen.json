@@ -8,7 +8,7 @@
       "title": "Meinungen äußern",
       "ru": "Выражать мнение",
       "words": [
-        {"de": "die Meinung", "pl": "die Meinungen", "ru": "мнение", "note": "meiner Meinung nach — по моему мнению"},
+        {"de": "die Meinung", "pl": "-en", "ru": "мнение", "note": "meiner Meinung nach — по моему мнению"},
         {"de": "meinen", "ru": "считать, полагать; иметь в виду", "note": "hat gemeint. Was meinst du? — Как ты думаешь? / Что ты имеешь в виду?"},
         {"de": "dafür sein", "ru": "быть за", "note": "Ich bin dafür. — Я за."},
         {"de": "dagegen sein", "ru": "быть против", "note": "Ich bin dagegen. — Я против."},
@@ -34,15 +34,15 @@
         {"de": "höflich", "ru": "вежливый"},
         {"de": "dumm", "ru": "глупый"},
         {"de": "unhöflich", "ru": "невежливый, грубый"},
-        {"de": "der Inhalt", "pl": "die Inhalte", "ru": "содержание"},
+        {"de": "der Inhalt", "pl": "-e", "ru": "содержание"},
         {"de": "die Nachrichten", "ru": "новости", "note": "только мн. ч. в значении «новости»; die Nachricht — сообщение"},
         {"de": "vorschlagen", "ru": "предлагать", "note": "hat vorgeschlagen; отделяемый: Was schlägst du vor? (a → ä: du schlägst, er schlägt)"},
         {"de": "merken", "ru": "замечать; запоминать", "note": "hat gemerkt; sich etwas merken — запомнить"},
         {"de": "einfallen", "ru": "приходить в голову, вспоминаться", "note": "ist eingefallen! Mir fällt ... ein — мне приходит в голову (Dativ)"},
         {"de": "stören", "ru": "мешать, беспокоить", "note": "hat gestört. Störe ich? — Я не помешаю?"},
         {"de": "versprechen", "ru": "обещать", "note": "hat versprochen; e → i: du versprichst"},
-        {"de": "das Handy", "pl": "die Handys", "ru": "мобильный телефон"},
-        {"de": "das Smartphone", "pl": "die Smartphones", "ru": "смартфон"},
+        {"de": "das Handy", "pl": "-s", "ru": "мобильный телефон"},
+        {"de": "das Smartphone", "pl": "-s", "ru": "смартфон"},
         {"de": "leihen", "ru": "одалживать, давать на время", "note": "hat geliehen. Kannst du mir ... leihen? — Можешь одолжить мне ...?"}
       ],
       "phrases": [
