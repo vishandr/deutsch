@@ -1,0 +1,108 @@
+{
+  "id": "a2-miteinander-sprechen",
+  "title": "A2 · L1 Miteinander sprechen",
+  "subtitle": "Deutsch intensiv Wortschatz A2 — Lektion 1",
+  "type": "vocab",
+  "sections": [
+    {
+      "title": "Meinungen äußern",
+      "ru": "Выражать мнение",
+      "words": [
+        {"de": "die Meinung", "pl": "die Meinungen", "ru": "мнение", "note": "meiner Meinung nach — по моему мнению"},
+        {"de": "meinen", "ru": "считать, полагать; иметь в виду", "note": "hat gemeint. Was meinst du? — Как ты думаешь? / Что ты имеешь в виду?"},
+        {"de": "dafür sein", "ru": "быть за", "note": "Ich bin dafür. — Я за."},
+        {"de": "dagegen sein", "ru": "быть против", "note": "Ich bin dagegen. — Я против."},
+        {"de": "diskutieren", "ru": "обсуждать, дискутировать", "note": "hat diskutiert (без ge-: глаголы на -ieren)"},
+        {"de": "streiten", "ru": "спорить, ссориться", "note": "hat gestritten; sich streiten — ссориться друг с другом"},
+        {"de": "recht haben", "ru": "быть правым", "note": "hat recht gehabt. Du hast recht. — Ты прав."},
+        {"de": "stimmen", "ru": "быть верным, соответствовать действительности", "note": "hat gestimmt. Das stimmt. — Это верно."}
+      ],
+      "phrases": [
+        {"de": "Das stimmt.", "ru": "Это верно. / Так и есть."},
+        {"de": "Du hast ganz recht.", "ru": "Ты совершенно прав."}
+      ],
+      "tip": "recht haben: про человека («du hast recht»). stimmen: про утверждение («das stimmt»). Сказать «das hat recht» нельзя."
+    },
+    {
+      "title": "Miteinander sprechen",
+      "ru": "Разговаривать друг с другом",
+      "words": [
+        {"de": "sagen", "ru": "говорить, сказать", "note": "hat gesagt"},
+        {"de": "zuhören", "ru": "слушать (внимательно), выслушивать", "note": "hat zugehört; отделяемый: Ich höre dir zu. + Dativ"},
+        {"de": "wahr", "ru": "правдивый, верный"},
+        {"de": "intelligent", "ru": "умный"},
+        {"de": "höflich", "ru": "вежливый"},
+        {"de": "dumm", "ru": "глупый"},
+        {"de": "unhöflich", "ru": "невежливый, грубый"},
+        {"de": "der Inhalt", "pl": "die Inhalte", "ru": "содержание"},
+        {"de": "die Nachrichten", "ru": "новости", "note": "только мн. ч. в значении «новости»; die Nachricht — сообщение"},
+        {"de": "vorschlagen", "ru": "предлагать", "note": "hat vorgeschlagen; отделяемый: Was schlägst du vor? (a → ä: du schlägst, er schlägt)"},
+        {"de": "merken", "ru": "замечать; запоминать", "note": "hat gemerkt; sich etwas merken — запомнить"},
+        {"de": "einfallen", "ru": "приходить в голову, вспоминаться", "note": "ist eingefallen! Mir fällt ... ein — мне приходит в голову (Dativ)"},
+        {"de": "stören", "ru": "мешать, беспокоить", "note": "hat gestört. Störe ich? — Я не помешаю?"},
+        {"de": "versprechen", "ru": "обещать", "note": "hat versprochen; e → i: du versprichst"},
+        {"de": "das Handy", "pl": "die Handys", "ru": "мобильный телефон"},
+        {"de": "das Smartphone", "pl": "die Smartphones", "ru": "смартфон"},
+        {"de": "leihen", "ru": "одалживать, давать на время", "note": "hat geliehen. Kannst du mir ... leihen? — Можешь одолжить мне ...?"}
+      ],
+      "phrases": [
+        {"de": "Sag das noch einmal.", "ru": "Скажи это ещё раз."},
+        {"de": "Du musst zuhören.", "ru": "Ты должен слушать."},
+        {"de": "Was schlägst du vor?", "ru": "Что ты предлагаешь?"},
+        {"de": "Mir ist seine Telefonnummer wieder eingefallen.", "ru": "Я снова вспомнил его номер телефона."},
+        {"de": "Sie ist 79 86 68 26.", "ru": "Он такой: 79 86 68 26. (die Nummer → sie)"},
+        {"de": "Kannst du mir dein Handy kurz leihen?", "ru": "Можешь ненадолго одолжить мне свой телефон?"}
+      ],
+      "tip": "einfallen строится как «мне пришло в голову»: что вспоминается, то и подлежащее, а человек стоит в дативе (mir, dir, ihm). Перфект с sein: Mir ist ... eingefallen."
+    },
+    {
+      "title": "Reaktionen",
+      "ru": "Реакции",
+      "words": [
+        {"de": "lügen", "ru": "лгать, врать", "note": "hat gelogen"},
+        {"de": "der Quatsch", "ru": "чепуха, ерунда", "note": "только ед. ч."},
+        {"de": "leidtun", "ru": "сожалеть", "note": "hat leidgetan. Es tut mir leid. — Мне жаль. (Dativ)"},
+        {"de": "egal", "ru": "всё равно, безразлично", "note": "Das ist mir egal."},
+        {"de": "verrückt", "ru": "сумасшедший, безумный"},
+        {"de": "natürlich", "ru": "конечно; естественный"},
+        {"de": "genau", "ru": "точно; именно"},
+        {"de": "ganz", "ru": "совсем, совершенно; целый"},
+        {"de": "sicher", "ru": "уверенный; надёжный; наверняка", "note": "sich sicher sein — быть уверенным"},
+        {"de": "wahrscheinlich", "ru": "вероятно"},
+        {"de": "unsicher", "ru": "неуверенный"},
+        {"de": "unwahrscheinlich", "ru": "маловероятный, неправдоподобный"}
+      ],
+      "phrases": [
+        {"de": "Das ist nicht wahr. Er lügt!", "ru": "Это неправда. Он врёт!"},
+        {"de": "So ein Quatsch!", "ru": "Что за чушь!"},
+        {"de": "Das war dumm von mir. Es tut mir leid.", "ru": "Это было глупо с моей стороны. Мне жаль."},
+        {"de": "Das ist mir egal.", "ru": "Мне всё равно."},
+        {"de": "Das ist verrückt.", "ru": "Это безумие."},
+        {"de": "Das weiß ich ganz genau.", "ru": "Это я знаю совершенно точно."},
+        {"de": "Bist du dir da ganz sicher?", "ru": "Ты в этом совершенно уверен?"},
+        {"de": "Nein, ich bin mir unsicher.", "ru": "Нет, я не уверен."},
+        {"de": "Wahrscheinlich hat sie recht.", "ru": "Вероятно, она права."},
+        {"de": "Das ist unwahrscheinlich.", "ru": "Это маловероятно."}
+      ],
+      "tip": "Приставка un- даёт противоположное значение: höflich → unhöflich, sicher → unsicher, wahrscheinlich → unwahrscheinlich. Работает с очень многими прилагательными."
+    },
+    {
+      "title": "Bonus: Wortgeschichten",
+      "ru": "Происхождение и строение слов",
+      "words": [
+        {"de": "wahrscheinlich", "ru": "wahr (правда) + scheinen (казаться) + -lich → «кажущийся правдой», отсюда «вероятно»"},
+        {"de": "zuhören", "ru": "zu (к) + hören (слышать) → «прислушиваться к кому-то». Просто hören — слышать, zuhören — слушать внимательно"},
+        {"de": "vorschlagen", "ru": "vor (вперёд) + schlagen (бить, ударять) → «выдвинуть вперёд». Der Vorschlag — предложение"},
+        {"de": "einfallen", "ru": "ein (внутрь) + fallen (падать) → мысль «падает внутрь» головы. Ср. рус. «мне пришло в голову». Der Einfall — идея"},
+        {"de": "versprechen", "ru": "ver- + sprechen (говорить) → «изречь, связать себя словом». Das Versprechen — обещание. Но sich versprechen — оговориться!"},
+        {"de": "verrückt", "ru": "ver- + rücken (сдвигать) → «сдвинутый». Совсем как русское «сдвинутый», «крыша поехала»"},
+        {"de": "höflich", "ru": "der Hof (двор, в т.ч. королевский) + -lich → «как принято при дворе», придворный. Ср. рус. «куртуазный» от court"},
+        {"de": "leidtun", "ru": "das Leid (страдание, горе) + tun (делать) → «это причиняет мне горе». Отсюда Es tut mir leid"},
+        {"de": "der Inhalt", "ru": "in (в) + halten (держать) → «то, что содержится внутри». Рус. «со-держ-ание» устроено точно так же"},
+        {"de": "die Meinung", "ru": "meinen + -ung. Суффикс -ung делает из глагола существительное женского рода: meinen → Meinung, wohnen → Wohnung"},
+        {"de": "das Handy", "ru": "Псевдоанглицизм: в английском так мобильный не называют (там mobile / cell phone). Немцы взяли handy — «удобный, под рукой»"},
+        {"de": "der Quatsch", "ru": "Звукоподражание: изначально «хлюпанье, чавканье грязи» (quatschen — болтать). Ср. «болтовня, вода»"}
+      ]
+    }
+  ]
+}
