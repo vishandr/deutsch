@@ -1,0 +1,149 @@
+{
+  "id": "a2-miteinander-sprechen-dialoge",
+  "title": "A2 · L1 Miteinander sprechen · Dialoge",
+  "subtitle": "Deutsch intensiv Wortschatz A2 — Lektion 1 · Диалоги",
+  "type": "dialog",
+  "speakers": {
+    "#": "▶",
+    "M": "Mia",
+    "J": "Jonas"
+  },
+  "lines": [
+    {
+      "s": "#",
+      "de": "Kommst du mit ins Kino? · Dialog 1",
+      "ru": "Пойдёшь с нами в кино? · Диалог 1"
+    },
+    {
+      "s": "M",
+      "de": "Hallo, da bist du ja, wie geht's?",
+      "ru": "Привет, вот и ты, как дела?"
+    },
+    {
+      "s": "J",
+      "de": "Gut. Und, kommst du nun heute mit ins Kino oder nicht?",
+      "ru": "Хорошо. Ну так что, идёшь сегодня с нами в кино или нет?"
+    },
+    {
+      "s": "M",
+      "de": "Ich weiß von nichts.",
+      "ru": "Я ни о чём не знаю."
+    },
+    {
+      "s": "J",
+      "de": "Ich hab dich doch gestern gefragt und dir auf die Mailbox gesprochen.",
+      "ru": "Я же тебя вчера спрашивал и оставил сообщение на автоответчике."
+    },
+    {
+      "s": "M",
+      "de": "Ich habe heute meine Mutter besucht und hatte mein Handy vergessen. Was für einen Film wollt ihr ansehen?",
+      "ru": "Я сегодня ездила к маме и забыла телефон. Какой фильм вы хотите посмотреть?"
+    },
+    {
+      "s": "J",
+      "de": "Den neuen James Bond, der soll total interessant sein.",
+      "ru": "Новый «Джеймс Бонд», говорят, очень интересный."
+    },
+    {
+      "s": "M",
+      "de": "Wann wollt ihr gehen?",
+      "ru": "Когда вы хотите пойти?"
+    },
+    {
+      "s": "J",
+      "de": "Wir treffen uns um acht am Marktplatz und dann gehen wir alle zusammen zum „Cinerama“.",
+      "ru": "Встречаемся в восемь на рыночной площади, а потом все вместе идём в «Синераму»."
+    },
+    {
+      "s": "M",
+      "de": "Um acht kann ich leider noch nicht. Macht ihr danach noch etwas?",
+      "ru": "В восемь я, к сожалению, ещё не могу. Вы потом ещё что-нибудь будете делать?"
+    },
+    {
+      "s": "J",
+      "de": "Ich geh auf jeden Fall danach in den Club.",
+      "ru": "Я потом в любом случае иду в клуб."
+    },
+    {
+      "s": "M",
+      "de": "Da gehe ich mit.",
+      "ru": "Тогда я пойду с тобой."
+    },
+    {
+      "s": "#",
+      "de": "Au, mein Fuß! · Dialog 2",
+      "ru": "Ой, моя нога! · Диалог 2"
+    },
+    {
+      "s": "M",
+      "de": "Au, mein Fuß! Mann, pass doch auf!",
+      "ru": "Ой, моя нога! Да смотри же ты!"
+    },
+    {
+      "s": "J",
+      "de": "Es tut mir leid, das war dumm von mir.",
+      "ru": "Прости, это было глупо с моей стороны."
+    },
+    {
+      "s": "#",
+      "de": "Emils Freundin · Dialog 3",
+      "ru": "Девушка Эмиля · Диалог 3"
+    },
+    {
+      "s": "M",
+      "de": "Ich hab gehört, dass Emil eine neue Freundin hat.",
+      "ru": "Я слышала, что у Эмиля новая девушка."
+    },
+    {
+      "s": "J",
+      "de": "Das ist nicht wahr. Das ist total gelogen.",
+      "ru": "Это неправда. Это полное враньё."
+    },
+    {
+      "s": "#",
+      "de": "Wandern am Wochenende · Dialog 4",
+      "ru": "Поход на выходных · Диалог 4"
+    },
+    {
+      "s": "M",
+      "de": "Wir wollen am Wochenende zusammen wandern gehen. Bist du dafür oder dagegen?",
+      "ru": "Мы хотим на выходных вместе пойти в поход. Ты за или против?"
+    },
+    {
+      "s": "J",
+      "de": "Ich bin natürlich dafür. Du weißt doch genau, wie gerne ich wandere.",
+      "ru": "Я, конечно, за. Ты же знаешь, как я люблю ходить в походы."
+    },
+    {
+      "s": "#",
+      "de": "Rosi · Dialog 5",
+      "ru": "Рози · Диалог 5"
+    },
+    {
+      "s": "M",
+      "de": "Rosi will Sängerin werden?",
+      "ru": "Рози хочет стать певицей?"
+    },
+    {
+      "s": "J",
+      "de": "So ein Quatsch! Die kann ja gar nicht singen.",
+      "ru": "Что за чушь! Она же вообще не умеет петь."
+    }
+  ],
+  "notes": [
+    "Ich weiß von nichts. — устойчивое «я ни о чём не знаю / впервые слышу».",
+    "jemandem auf die Mailbox sprechen — оставить кому-то голосовое сообщение.",
+    "Ich habe meine Mutter besucht — Perfekt: haben + Partizip II; у besuchen нет ge- (приставка be-).",
+    "Was für einen Film? — «какой фильм?»; einen — Akkusativ, т. к. Film — дополнение.",
+    "Der soll interessant sein — sollen здесь значит «говорят, что…»: Он, говорят, интересный.",
+    "Wir treffen uns — sich treffen: встречаться (друг с другом).",
+    "mitkommen — пойти с говорящим («пойдёшь с нами?»), mitgehen — присоединиться к кому-то («пойду с тобой»).",
+    "Ich geh = Ich gehe — в разговорной речи -e в 1-м лице часто проглатывается.",
+    "Das war dumm von mir — «это было глупо с моей стороны»; unhöflich (невежливо) — про грубость, а не неловкость.",
+    "Das ist total gelogen — gelogen: Partizip II от lügen.",
+    "dafür / dagegen — da- + für / gegen: «за это / против этого».",
+    "Du weißt doch genau, wie… — doch = «же»; перед wie запятая (придаточное).",
+    "Die kann ja gar nicht singen — die = sie (разг.), ja = «же», gar nicht = «совсем не».",
+    "Sie will Sängerin werden — перед профессией после werden/sein артикль не ставится."
+  ]
+}
