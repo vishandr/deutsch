@@ -1,0 +1,1100 @@
+{
+  "id": "artikel-bitcoin",
+  "title": "B1 · Bitcoin-Interview 1: Idee und Technik",
+  "subtitle": "Журнальная статья: вымышленное интервью с Сатоши Накамото",
+  "type": "vocab",
+  "sections": [
+    {
+      "title": "Glaube und Quellen",
+      "ru": "Вера, тексты и источники",
+      "words": [
+        {
+          "de": "der Anfang",
+          "pl": "¨-e",
+          "ru": "начало",
+          "note": "Am Anfang war … — «В начале было …» (как в Библии); мн. ч. die Anfänge"
+        },
+        {
+          "de": "der Gründungstext",
+          "pl": "-e",
+          "ru": "основополагающий текст"
+        },
+        {
+          "de": "zitieren",
+          "ru": "цитировать",
+          "note": "hat zitiert; wird wie die Bibel zitiert — цитируют как Библию"
+        },
+        {
+          "de": "verehren",
+          "ru": "почитать, поклоняться",
+          "note": "hat verehrt"
+        },
+        {
+          "de": "korrumpiert",
+          "ru": "коррумпированный, испорченный"
+        },
+        {
+          "de": "die Zentralbank",
+          "pl": "-en",
+          "ru": "центральный банк"
+        },
+        {
+          "de": "manipulieren",
+          "ru": "манипулировать",
+          "note": "hat manipuliert"
+        },
+        {
+          "de": "öffentlich",
+          "ru": "публичный, открытый"
+        },
+        {
+          "de": "die Korrespondenz",
+          "ru": "переписка"
+        },
+        {
+          "de": "die Aussage",
+          "pl": "-n",
+          "ru": "высказывание, заявление; показание"
+        },
+        {
+          "de": "der Weggefährte",
+          "pl": "-n",
+          "ru": "соратник, спутник"
+        },
+        {
+          "de": "auswerten",
+          "ru": "анализировать, обрабатывать (данные)",
+          "note": "hat ausgewertet; отделяемый: wir werten aus; trennbar: wir werten aus, ausgewertet"
+        },
+        {
+          "de": "fiktiv",
+          "ru": "вымышленный"
+        },
+        {
+          "de": "allerdings",
+          "ru": "однако, правда, впрочем"
+        },
+        {
+          "de": "die Ersatzreligion",
+          "pl": "-en",
+          "ru": "суррогат религии"
+        },
+        {
+          "de": "werden zu + Dat.",
+          "ru": "превращаться в",
+          "note": "ist geworden; zu einer Religion werden"
+        },
+        {
+          "de": "der Quellcode",
+          "pl": "-s",
+          "ru": "исходный код"
+        },
+        {
+          "de": "veröffentlichen",
+          "ru": "публиковать",
+          "note": "hat veröffentlicht"
+        },
+        {
+          "de": "damit",
+          "ru": "чтобы (союз)",
+          "note": "глагол в конце: damit alle es prüfen können"
+        },
+        {
+          "de": "gegen Ende",
+          "ru": "к концу"
+        },
+        {
+          "de": "die Mitarbeit",
+          "pl": "Sg.",
+          "ru": "участие в работе, сотрудничество"
+        },
+        {
+          "de": "mysteriös",
+          "ru": "таинственный"
+        },
+        {
+          "de": "die Gründerfigur",
+          "pl": "-en",
+          "ru": "фигура основателя"
+        },
+        {
+          "de": "sprechen über + Akk.",
+          "ru": "говорить о",
+          "note": "hat gesprochen; e → i: er spricht"
+        },
+        {
+          "de": "der Personenkult",
+          "pl": "-e",
+          "ru": "культ личности"
+        },
+        {
+          "de": "die Autorität",
+          "pl": "-en",
+          "ru": "авторитет"
+        },
+        {
+          "de": "stark",
+          "ru": "сильный"
+        },
+        {
+          "de": "die Gemeinschaft",
+          "pl": "-en",
+          "ru": "сообщество"
+        },
+        {
+          "de": "schlecht",
+          "ru": "плохой"
+        },
+        {
+          "de": "brauchen",
+          "ru": "нуждаться",
+          "note": "hat gebraucht"
+        },
+        {
+          "de": "das Ansehen",
+          "pl": "Sg.",
+          "ru": "репутация, престиж"
+        },
+        {
+          "de": "riskieren",
+          "ru": "рисковать",
+          "note": "hat riskiert"
+        },
+        {
+          "de": "problematisch",
+          "ru": "проблематичный"
+        },
+        {
+          "de": "der Zweifel",
+          "pl": "-",
+          "ru": "сомнение"
+        },
+        {
+          "de": "der Verrat",
+          "pl": "Sg.",
+          "ru": "предательство"
+        },
+        {
+          "de": "gelten als + Nom.",
+          "ru": "считаться (кем-то, чем-то)",
+          "note": "hat gegolten; e → i: es gilt; Zweifel gelten als Verrat — сомнения считаются предательством"
+        },
+        {
+          "de": "die Abwägung",
+          "pl": "-en",
+          "ru": "взвешивание, компромисс"
+        },
+        {
+          "de": "moralisch",
+          "ru": "моральный"
+        },
+        {
+          "de": "die Frage",
+          "pl": "-n",
+          "ru": "вопрос"
+        },
+        {
+          "de": "der / die Heilige",
+          "pl": "-n / -n",
+          "ru": "святой / святая"
+        },
+        {
+          "de": "der Ketzer",
+          "pl": "-",
+          "ru": "еретик"
+        },
+        {
+          "de": "der Fehler",
+          "pl": "-",
+          "ru": "ошибка"
+        },
+        {
+          "de": "suchen nach + Dat.",
+          "ru": "искать",
+          "note": "hat gesucht"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Schon damit klingt die Bitcoin-Welt religiös.",
+          "ru": "Уже это звучит религиозно."
+        },
+        {
+          "de": "ein exklusives, allerdings fiktives Interview",
+          "ru": "эксклюзивное, правда, вымышленное интервью"
+        },
+        {
+          "de": "Bitcoin ist für viele zu einer Ersatzreligion geworden.",
+          "ru": "Для многих биткойн стал суррогатом религии."
+        },
+        {
+          "de": "Eine starke Gemeinschaft ist nicht grundsätzlich schlecht.",
+          "ru": "Сильное сообщество — в принципе не плохо."
+        },
+        {
+          "de": "Problematisch wird es, wenn …",
+          "ru": "Проблемы начинаются, когда …"
+        },
+        {
+          "de": "auch dann, wenn der Preis steigt",
+          "ru": "даже тогда, когда цена растёт"
+        }
+      ],
+      "tip": "damit = чтобы (разные подлежащие): Der Code wurde veröffentlicht, damit Behauptungen überprüft werden können. Безличный пассив: dass weniger über X gesprochen wird — чтобы о X говорили меньше. gelten als + Nom.: Zweifel gelten als Verrat."
+    },
+    {
+      "title": "Wie alles begann",
+      "ru": "Как всё началось",
+      "words": [
+        {
+          "de": "das Ereignis",
+          "pl": "-se",
+          "ru": "событие"
+        },
+        {
+          "de": "jdn. dazu bringen, etw. zu tun",
+          "ru": "побудить кого-то что-то сделать",
+          "note": "hat gebracht"
+        },
+        {
+          "de": "entwickeln",
+          "ru": "разрабатывать, развивать",
+          "note": "hat entwickelt"
+        },
+        {
+          "de": "enttäuschen",
+          "ru": "разочаровывать",
+          "note": "hat enttäuscht"
+        },
+        {
+          "de": "der Entwurf",
+          "pl": "¨-e",
+          "ru": "проект, набросок, черновик",
+          "note": "мн. ч. die Entwürfe"
+        },
+        {
+          "de": "entstehen",
+          "ru": "возникать, появляться",
+          "note": "entstand, ist entstanden"
+        },
+        {
+          "de": "bewusst",
+          "ru": "сознательно, намеренно"
+        },
+        {
+          "de": "herausfinden",
+          "ru": "выяснить",
+          "note": "hat herausgefunden; отделяемый: ich finde heraus; trennbar: ich finde heraus"
+        },
+        {
+          "de": "tatsächlich",
+          "ru": "действительно, на самом деле"
+        },
+        {
+          "de": "die Schwierigkeit",
+          "pl": "-en",
+          "ru": "трудность"
+        },
+        {
+          "de": "ins Spiel kommen",
+          "ru": "вступать в игру, появляться",
+          "note": "ist gekommen"
+        },
+        {
+          "de": "der Angriff",
+          "pl": "-e",
+          "ru": "атака, нападение"
+        },
+        {
+          "de": "die Umsetzung",
+          "pl": "-en",
+          "ru": "реализация, воплощение"
+        },
+        {
+          "de": "weitgehend",
+          "ru": "в основном, в значительной степени"
+        },
+        {
+          "de": "fertigstellen",
+          "ru": "завершить, доделать",
+          "note": "hat fertiggestellt; отделяемый; trennbar: fertiggestellt"
+        },
+        {
+          "de": "sich zuspitzen",
+          "ru": "обостряться",
+          "note": "hat sich zugespitzt; отделяемый: spitzt sich zu"
+        },
+        {
+          "de": "sich ergeben",
+          "ru": "получиться, возникнуть (о возможности)",
+          "note": "ergab sich, hat sich ergeben"
+        },
+        {
+          "de": "der Zeitpunkt",
+          "pl": "-e",
+          "ru": "момент (времени)"
+        },
+        {
+          "de": "die Bekanntgabe",
+          "ru": "объявление, оглашение"
+        },
+        {
+          "de": "ursprünglich",
+          "ru": "изначальный, первоначально"
+        },
+        {
+          "de": "das Projekt",
+          "pl": "-e",
+          "ru": "проект"
+        },
+        {
+          "de": "bestehen",
+          "ru": "существовать; сдать (экзамен)",
+          "note": "hat bestanden; die Möglichkeit besteht — возможность есть"
+        },
+        {
+          "de": "der Zugangsschlüssel",
+          "pl": "-",
+          "ru": "ключ доступа"
+        },
+        {
+          "de": "prüfen",
+          "ru": "проверять",
+          "note": "hat geprüft"
+        },
+        {
+          "de": "die Genehmigung",
+          "pl": "-en",
+          "ru": "разрешение"
+        },
+        {
+          "de": "der Kern",
+          "pl": "-e",
+          "ru": "ядро, суть"
+        },
+        {
+          "de": "vorhanden",
+          "ru": "имеющийся, в наличии"
+        },
+        {
+          "de": "rechnen mit + Dat.",
+          "ru": "рассчитывать на, ожидать",
+          "note": "hat gerechnet"
+        },
+        {
+          "de": "spezialisiert",
+          "ru": "специализированный"
+        },
+        {
+          "de": "der Dienst",
+          "pl": "-e",
+          "ru": "служба, сервис"
+        },
+        {
+          "de": "freiwillig",
+          "ru": "добровольно"
+        },
+        {
+          "de": "der Punkt",
+          "pl": "-e",
+          "ru": "пункт, момент, точка",
+          "note": "der wichtige Punkt — важный момент"
+        },
+        {
+          "de": "die Wahl",
+          "pl": "-en",
+          "ru": "выбор; выборы"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Da muss ich dich enttäuschen.",
+          "ru": "Тут я должен тебя разочаровать."
+        },
+        {
+          "de": "Einen solchen Moment hat es nie gegeben.",
+          "ru": "Такого момента никогда не было."
+        },
+        {
+          "de": "Das war bewusst so.",
+          "ru": "Так было задумано (намеренно)."
+        },
+        {
+          "de": "Die Schwierigkeiten beginnen, sobald echte Menschen ins Spiel kommen.",
+          "ru": "Трудности начинаются, как только в игру вступают реальные люди."
+        },
+        {
+          "de": "Die Finanzkrise spitzte sich zu.",
+          "ru": "Финансовый кризис обострился."
+        },
+        {
+          "de": "Ist das noch das Projekt, das du ursprünglich schaffen wolltest?",
+          "ru": "Это ещё тот проект, который ты изначально хотел создать?"
+        },
+        {
+          "de": "Ich rechnete damit.",
+          "ru": "Я на это рассчитывал."
+        },
+        {
+          "de": "Der wichtige Punkt ist, dass …",
+          "ru": "Важно то, что …"
+        }
+      ],
+      "tip": "Präteritum в рассказе о прошлом: beginnen → begann, entstehen → entstand, sein → war, sich ergeben → ergab sich, sich zuspitzen → spitzte sich zu. «sobald» = как только — глагол уходит в конец: sobald Menschen ins Spiel kommen. denen — Dativ Plural относительного местоимения: Dienste, denen Menschen vertrauen (vertrauen + Dat.)."
+    },
+    {
+      "title": "Motivation und Vertrauen",
+      "ru": "Мотивация и доверие",
+      "words": [
+        {
+          "de": "ins Leben rufen",
+          "ru": "создать, основать («вызвать к жизни»)",
+          "note": "hat gerufen"
+        },
+        {
+          "de": "der Wert",
+          "pl": "-e",
+          "ru": "ценность, стоимость",
+          "note": "der Werttransfer — перевод ценностей"
+        },
+        {
+          "de": "kranken an + Dat.",
+          "ru": "страдать (недостатком), «болеть» чем-то",
+          "note": "hat gekrankt"
+        },
+        {
+          "de": "das Grundproblem",
+          "pl": "-e",
+          "ru": "базовая проблема"
+        },
+        {
+          "de": "vertrauen + Dat.",
+          "ru": "доверять кому-то",
+          "note": "hat vertraut; das Vertrauen — доверие"
+        },
+        {
+          "de": "im Gegenteil",
+          "ru": "наоборот"
+        },
+        {
+          "de": "zahlreich",
+          "ru": "многочисленный"
+        },
+        {
+          "de": "klug",
+          "ru": "умный"
+        },
+        {
+          "de": "der Ansatz",
+          "pl": "¨-e",
+          "ru": "подход, попытка решения",
+          "note": "мн. ч. die Ansätze"
+        },
+        {
+          "de": "die Abhängigkeit",
+          "pl": "-en",
+          "ru": "зависимость"
+        },
+        {
+          "de": "beseitigen",
+          "ru": "устранить",
+          "note": "hat beseitigt"
+        },
+        {
+          "de": "antreiben",
+          "ru": "подталкивать, мотивировать",
+          "note": "trennbar: hat mich angetrieben"
+        },
+        {
+          "de": "verschieben",
+          "ru": "переносить, сдвигать",
+          "note": "hat verschoben"
+        },
+        {
+          "de": "überprüfbar",
+          "ru": "проверяемый"
+        },
+        {
+          "de": "der Nachweis",
+          "pl": "-e",
+          "ru": "доказательство, подтверждение"
+        },
+        {
+          "de": "der Anreiz",
+          "pl": "-e",
+          "ru": "стимул"
+        },
+        {
+          "de": "ersetzen",
+          "ru": "заменять",
+          "note": "hat ersetzt; ersetzen durch + Akk. — заменить чем-то"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Viele mussten wenigen vertrauen.",
+          "ru": "Многим приходилось доверять немногим."
+        },
+        {
+          "de": "Genau das hat mich angetrieben.",
+          "ru": "Именно это меня и подталкивало."
+        },
+        {
+          "de": "nicht einfach verschoben, sondern ersetzt",
+          "ru": "не просто перенесено, а заменено"
+        }
+      ],
+      "tip": "«Nicht, weil niemand versucht hätte …» — Konjunktiv II прошедшего (hätte + Partizip II): «не потому, что никто будто бы не пытался». «nicht …, sondern …» — «не …, а …» после отрицания."
+    },
+    {
+      "title": "Die Technik",
+      "ru": "Как это работает",
+      "words": [
+        {
+          "de": "lösen",
+          "ru": "решать (проблему)",
+          "note": "hat gelöst; die Lösung — решение"
+        },
+        {
+          "de": "verbinden",
+          "ru": "соединять",
+          "note": "verband, hat verbunden"
+        },
+        {
+          "de": "die Stelle",
+          "pl": "-n",
+          "ru": "здесь: инстанция, орган",
+          "note": "zentrale Stelle; ещё: место, должность"
+        },
+        {
+          "de": "die Zahlung",
+          "pl": "-en",
+          "ru": "платёж"
+        },
+        {
+          "de": "gültig",
+          "ru": "действительный, имеющий силу"
+        },
+        {
+          "de": "die Signatur",
+          "pl": "-en",
+          "ru": "подпись"
+        },
+        {
+          "de": "verfügen über + Akk.",
+          "ru": "распоряжаться, располагать",
+          "note": "hat verfügt"
+        },
+        {
+          "de": "die Einheit",
+          "pl": "-en",
+          "ru": "единица"
+        },
+        {
+          "de": "verhindern",
+          "ru": "предотвращать, не допускать",
+          "note": "hat verhindert"
+        },
+        {
+          "de": "ausgeben",
+          "ru": "тратить (деньги)",
+          "note": "hat ausgegeben; e → i: gibt aus; trennbar: gibt aus, ausgegeben"
+        },
+        {
+          "de": "ergänzen um + Akk.",
+          "ru": "дополнять чем-то",
+          "note": "hat ergänzt"
+        },
+        {
+          "de": "die Reihenfolge",
+          "pl": "-n",
+          "ru": "порядок, последовательность"
+        },
+        {
+          "de": "sichern",
+          "ru": "обеспечивать, защищать, закреплять",
+          "note": "hat gesichert; die Sicherheit — безопасность"
+        },
+        {
+          "de": "die Rechenarbeit",
+          "ru": "вычислительная работа"
+        },
+        {
+          "de": "erheblich",
+          "ru": "значительный, существенный"
+        },
+        {
+          "de": "der Aufwand",
+          "ru": "затраты, усилия"
+        },
+        {
+          "de": "nachträglich",
+          "ru": "задним числом, впоследствии"
+        },
+        {
+          "de": "verändern",
+          "ru": "изменять",
+          "note": "hat verändert"
+        },
+        {
+          "de": "also",
+          "ru": "то есть, итак",
+          "note": "не «также»! также = auch"
+        },
+        {
+          "de": "der Teilnehmer",
+          "pl": "-",
+          "ru": "участник",
+          "note": "teilnehmen an + Dat. — участвовать"
+        },
+        {
+          "de": "akzeptieren",
+          "ru": "принимать, признавать",
+          "note": "hat akzeptiert"
+        },
+        {
+          "de": "jener, jene, jenes",
+          "ru": "тот, та, то (книжное)",
+          "note": "jene Kette, in der … — та цепочка, в которой …"
+        },
+        {
+          "de": "die Kette",
+          "pl": "-n",
+          "ru": "цепь, цепочка",
+          "note": "die Blockchain = Blockkette"
+        },
+        {
+          "de": "stecken in + Dat.",
+          "ru": "быть вложенным, «сидеть» в чём-то",
+          "note": "hat gesteckt; in der Kette steckt Arbeit — в цепочку вложен труд"
+        },
+        {
+          "de": "gemeinsam",
+          "ru": "общий, совместный"
+        },
+        {
+          "de": "ohne dass …",
+          "ru": "без того чтобы …, при этом не …",
+          "note": "глагол в конце"
+        },
+        {
+          "de": "der Buchhalter",
+          "pl": "-",
+          "ru": "бухгалтер"
+        },
+        {
+          "de": "benötigen",
+          "ru": "нуждаться, требовать",
+          "note": "hat benötigt; = brauchen, только официальнее"
+        },
+        {
+          "de": "übertragen",
+          "ru": "переводить, передавать",
+          "note": "untrennbar: übertragen, übertrug, hat übertragen"
+        },
+        {
+          "de": "direkt",
+          "ru": "напрямую"
+        },
+        {
+          "de": "die Ausgabe",
+          "pl": "-n",
+          "ru": "выпуск, эмиссия; также расход, трата",
+          "note": "от ausgeben"
+        },
+        {
+          "de": "die Buchung",
+          "pl": "-en",
+          "ru": "проводка (бухг.), бронирование",
+          "note": "от buchen"
+        },
+        {
+          "de": "es gibt + Akk.",
+          "ru": "есть, имеется"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie hast du das Problem gelöst? — Indem ich …",
+          "ru": "Как ты решил проблему? — Тем, что я …"
+        },
+        {
+          "de": "dieselbe Einheit zweimal ausgeben",
+          "ru": "потратить одну и ту же единицу дважды"
+        },
+        {
+          "de": "mit erheblichem Aufwand",
+          "ru": "с большими затратами"
+        },
+        {
+          "de": "ohne dass eine Bank benötigt wird",
+          "ru": "без необходимости в банке"
+        },
+        {
+          "de": "Werte können direkt übertragen werden.",
+          "ru": "Ценности можно переводить напрямую."
+        }
+      ],
+      "tip": "«Wie? — Indem …» — ответ «каким образом»: indem + глагол в конце (Indem ich Technologien verband). «sich lassen + Infinitiv» = «можно»: Auf Papier lassen sich viele Systeme beschreiben — на бумаге можно описать много систем; ob sich ein System bauen lässt — можно ли построить систему. Passiv: Deren Reihenfolge wird durch Proof of Work gesichert — порядок обеспечивается (werden + Partizip II, «кем/чем» = durch). Пассив с модальным глаголом: können + Partizip II + werden в конце — übertragen werden können. «Ausgabe- und Buchungsstelle» = Ausgabestelle und Buchungsstelle: общую часть заменяет дефис."
+    },
+    {
+      "title": "Bitcoin im Alltag",
+      "ru": "Биткойн в повседневной жизни",
+      "words": [
+        {
+          "de": "mögen (das mag sein)",
+          "ru": "здесь: может быть, пожалуй",
+          "note": "Das mag gut klingen — пусть это и звучит хорошо"
+        },
+        {
+          "de": "klingen",
+          "ru": "звучать",
+          "note": "klang, hat geklungen"
+        },
+        {
+          "de": "jdm. klar sein",
+          "ru": "быть понятным кому-то",
+          "note": "Mir ist klar — мне понятно (Dativ!)"
+        },
+        {
+          "de": "noch immer",
+          "ru": "всё ещё, до сих пор",
+          "note": "= immer noch"
+        },
+        {
+          "de": "der Alltag",
+          "ru": "повседневная жизнь, будни",
+          "note": "im Alltag — в быту"
+        },
+        {
+          "de": "helfen + Dat.",
+          "ru": "помогать кому-то",
+          "note": "hat geholfen; e → i: er hilft; wie ihnen … helfen soll — чем он им должен помочь"
+        },
+        {
+          "de": "das Werkzeug",
+          "pl": "-e",
+          "ru": "инструмент"
+        },
+        {
+          "de": "nützlich",
+          "ru": "полезный"
+        },
+        {
+          "de": "existieren",
+          "ru": "существовать",
+          "note": "hat existiert"
+        },
+        {
+          "de": "die Möglichkeit",
+          "pl": "-en",
+          "ru": "возможность"
+        },
+        {
+          "de": "empfangen",
+          "ru": "получать, принимать",
+          "note": "empfing, hat empfangen"
+        },
+        {
+          "de": "das Konto",
+          "pl": "-en",
+          "ru": "счёт (в банке)",
+          "note": "ein Konto eröffnen — открыть счёт; мн. ч. die Konten"
+        },
+        {
+          "de": "eröffnen",
+          "ru": "открывать (счёт, магазин)",
+          "note": "hat eröffnet"
+        },
+        {
+          "de": "der Händler",
+          "pl": "-",
+          "ru": "торговец, продавец"
+        },
+        {
+          "de": "zu jeder Zeit",
+          "ru": "в любое время"
+        },
+        {
+          "de": "annehmen",
+          "ru": "принимать (платёж, предложение)",
+          "note": "hat angenommen; e → i: nimmt an; trennbar: nimmt an, angenommen"
+        },
+        {
+          "de": "einseitig",
+          "ru": "односторонний, в одностороннем порядке"
+        },
+        {
+          "de": "rückbuchen",
+          "ru": "сторнировать, вернуть платёж",
+          "note": "hat rückgebucht; rückgebucht"
+        },
+        {
+          "de": "der Nutzer",
+          "pl": "-",
+          "ru": "пользователь"
+        },
+        {
+          "de": "verwahren",
+          "ru": "хранить (на сохранении)",
+          "note": "hat verwahrt"
+        },
+        {
+          "de": "statt … zu + Inf.",
+          "ru": "вместо того чтобы …"
+        },
+        {
+          "de": "lediglich",
+          "ru": "лишь, всего лишь"
+        },
+        {
+          "de": "die Forderung",
+          "pl": "-en",
+          "ru": "требование, долговое требование"
+        },
+        {
+          "de": "gegenüber + Dat.",
+          "ru": "по отношению к, перед"
+        },
+        {
+          "de": "besitzen",
+          "ru": "владеть, обладать",
+          "note": "besaß, hat besessen"
+        },
+        {
+          "de": "versprechen",
+          "ru": "обещать",
+          "note": "verspricht, versprach, hat versprochen"
+        },
+        {
+          "de": "sicherlich",
+          "ru": "наверняка, безусловно"
+        },
+        {
+          "de": "der Vorteil",
+          "pl": "-e",
+          "ru": "преимущество",
+          "note": "↔ der Nachteil — недостаток"
+        },
+        {
+          "de": "zwingend",
+          "ru": "обязательно, непременно"
+        },
+        {
+          "de": "die Bequemlichkeit",
+          "ru": "удобство",
+          "note": "bequem — удобный"
+        },
+        {
+          "de": "liegen in + Dat.",
+          "ru": "заключаться в",
+          "note": "hat gelegen"
+        },
+        {
+          "de": "die Wahlfreiheit",
+          "ru": "свобода выбора"
+        },
+        {
+          "de": "der Zwischenmann",
+          "pl": "¨-er",
+          "ru": "посредник",
+          "note": "мн. ч. die Zwischenmänner"
+        },
+        {
+          "de": "nutzen",
+          "ru": "пользоваться, использовать",
+          "note": "hat genutzt"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Das mag gut klingen, aber …",
+          "ru": "Это, может, и звучит хорошо, но …"
+        },
+        {
+          "de": "Vielen Menschen ist nicht klar, wie …",
+          "ru": "Многим людям непонятно, как …"
+        },
+        {
+          "de": "Ein Werkzeug ist nicht automatisch nützlich, nur weil es existiert.",
+          "ru": "Инструмент не становится полезным автоматически только потому, что он существует."
+        },
+        {
+          "de": "ohne zuerst ein Konto eröffnen zu müssen",
+          "ru": "не открывая сначала счёт"
+        },
+        {
+          "de": "Der Vorteil liegt in der Wahlfreiheit.",
+          "ru": "Преимущество — в свободе выбора."
+        },
+        {
+          "de": "Du kannst, musst aber nicht.",
+          "ru": "Можешь, но не обязан."
+        }
+      ],
+      "tip": "mögen + Infinitiv = допущение «пожалуй, возможно»: Das mag sein — может быть. sollen в косвенном вопросе: wie Bitcoin helfen soll — как (по замыслу) биткойн должен помогать. Dativ-конструкция без подлежащего-человека: Mir ist kalt / Mir ist klar. zu + Infinitiv: die Möglichkeit, Werte zu empfangen; ohne … zu müssen — не будучи обязанным; statt … zu besitzen — вместо того чтобы владеть. «Auch ist der Vorteil …» — если предложение начинается с auch, глагол сразу на 2-м месте."
+    },
+    {
+      "title": "Bonus: Wortgeschichten",
+      "ru": "Как устроены слова",
+      "words": [
+        {
+          "de": "Weggefährte",
+          "ru": "der Weg (путь) + Gefährte (от fahren — ехать) — «попутчик», тот, кто идёт тем же путём"
+        },
+        {
+          "de": "Entwurf",
+          "ru": "ent- + werfen (бросать) — буквально «набросок», как по-русски «набросать план»"
+        },
+        {
+          "de": "Ereignis",
+          "ru": "от старого eräugnen — «поставить перед глазами» (das Auge): событие — то, что увидели"
+        },
+        {
+          "de": "Abhängigkeit",
+          "ru": "ab + hängen (висеть) — «свисать от чего-то», как русское за-висеть"
+        },
+        {
+          "de": "zuspitzen",
+          "ru": "zu + spitz (острый) — «заострять»; sich zuspitzen = обостряться, та же картинка, что в русском"
+        },
+        {
+          "de": "Gründungstext",
+          "ru": "gründen (основывать) ← der Grund (основание, дно) + Text"
+        },
+        {
+          "de": "Vertrauen",
+          "ru": "ver- + trauen; родственно treu (верный) и англ. trust"
+        },
+        {
+          "de": "Nachweis",
+          "ru": "nach (вслед) + weisen (указывать) — «указание, подтверждающее» факт"
+        },
+        {
+          "de": "Umsetzung",
+          "ru": "um + setzen — «пересадить» идею с бумаги в дело"
+        },
+        {
+          "de": "Ansatz",
+          "ru": "an + setzen (приставить) — точка, к которой «приставляют» решение"
+        },
+        {
+          "de": "beseitigen (Herkunft)",
+          "ru": "bei + Seite (сторона) — «убрать в сторону»"
+        },
+        {
+          "de": "Anreiz",
+          "ru": "an + reizen (манить, раздражать) — то, что манит действовать"
+        },
+        {
+          "de": "kranken an",
+          "ru": "от krank (больной) — система «болела» проблемой"
+        },
+        {
+          "de": "Bekanntgabe",
+          "ru": "bekannt (известный) + geben — «сделать известным»"
+        },
+        {
+          "de": "Einheit",
+          "ru": "ein (один) + -heit — «одность», единица"
+        },
+        {
+          "de": "Schwierigkeit",
+          "ru": "schwierig ← schwer (тяжёлый) + -keit"
+        },
+        {
+          "de": "Reihenfolge",
+          "ru": "die Reihe (ряд) + folgen (следовать) — «как следуют в ряду»"
+        },
+        {
+          "de": "Aufwand",
+          "ru": "auf + wenden (поворачивать, тратить) — то, что «обращено» на дело: затраты"
+        },
+        {
+          "de": "nachträglich (Herkunft)",
+          "ru": "nach (после) + tragen (нести) — «донесённый потом»"
+        },
+        {
+          "de": "Teilnehmer",
+          "ru": "der Teil (часть) + nehmen (брать) — «берущий часть», как русское у-част-ник"
+        },
+        {
+          "de": "Buchhalter",
+          "ru": "das Buch (книга) + halten (держать, вести) — «ведущий книги»; русское «бухгалтер» взято отсюда"
+        },
+        {
+          "de": "übertragen (Herkunft)",
+          "ru": "über (через) + tragen (нести) — «перенести через»; ср. лат. trans-ferre → «трансфер»"
+        },
+        {
+          "de": "Buchung",
+          "ru": "buchen ← das Buch: «записать в книгу» — и проводка, и бронь"
+        },
+        {
+          "de": "Alltag",
+          "ru": "all (весь, каждый) + der Tag — «каждый день», будни"
+        },
+        {
+          "de": "Werkzeug",
+          "ru": "das Werk (работа) + das Zeug (вещи, снасти) — «рабочая снасть»"
+        },
+        {
+          "de": "Händler",
+          "ru": "handeln (торговать, действовать) ← die Hand: торговля шла «из рук в руки»"
+        },
+        {
+          "de": "Vorteil",
+          "ru": "vor (впереди) + der Teil — «доля наперёд»; Nachteil — «доля сзади»"
+        },
+        {
+          "de": "lediglich (Herkunft)",
+          "ru": "от ledig (свободный, холостой) — «ничем не дополненный», то есть «лишь»"
+        },
+        {
+          "de": "einseitig (Herkunft)",
+          "ru": "ein + die Seite — «с одной стороны», односторонний"
+        },
+        {
+          "de": "Zwischenmann",
+          "ru": "zwischen (между) + der Mann — «человек посередине»"
+        },
+        {
+          "de": "Wahlfreiheit",
+          "ru": "die Wahl (выбор; также выборы) + die Freiheit (свобода)"
+        },
+        {
+          "de": "ursprünglich (Herkunft)",
+          "ru": "der Ursprung (исток) ← ur- (пра-) + springen — «то, откуда бьёт родник»"
+        },
+        {
+          "de": "freiwillig (Herkunft)",
+          "ru": "frei (свободный) + der Wille (воля) — «по свободной воле», как русское до-бро-вольно"
+        },
+        {
+          "de": "Genehmigung",
+          "ru": "genehm (приятный, угодный) ← nehmen: «то, что можно принять», разрешение"
+        },
+        {
+          "de": "Ketzer",
+          "ru": "от катаров (Katharer) — средневековой секты; так звали всех еретиков"
+        },
+        {
+          "de": "Verrat",
+          "ru": "ver- + raten (советовать) — «дать дурной совет», выдать"
+        },
+        {
+          "de": "Ansehen",
+          "ru": "an + sehen — «как на тебя смотрят»: репутация"
+        },
+        {
+          "de": "Quellcode",
+          "ru": "die Quelle (источник, родник) + der Code — «исходный» код"
+        },
+        {
+          "de": "Abwägung",
+          "ru": "ab + wägen (взвешивать; ср. die Waage — весы) — «взвешивание» за и против"
+        }
+      ]
+    }
+  ]
+}

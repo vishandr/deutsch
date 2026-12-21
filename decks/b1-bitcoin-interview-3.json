@@ -1,0 +1,973 @@
+{
+  "id": "b1-bitcoin-interview-3",
+  "title": "B1 · Bitcoin-Interview 3: Kapital und Zukunft",
+  "subtitle": "Журнальная статья: вымышленное интервью с Сатоши Накамото",
+  "type": "vocab",
+  "sections": [
+    {
+      "title": "Konzerne und Kapital",
+      "ru": "Концерны и капитал",
+      "words": [
+        {
+          "de": "beurteilen",
+          "ru": "оценивать, судить о",
+          "note": "hat beurteilt"
+        },
+        {
+          "de": "die Entwicklung",
+          "pl": "-en",
+          "ru": "развитие, тенденция; разработка"
+        },
+        {
+          "de": "der Finanzkonzern",
+          "pl": "-e",
+          "ru": "финансовый концерн"
+        },
+        {
+          "de": "das Unternehmen",
+          "pl": "-",
+          "ru": "предприятие, компания"
+        },
+        {
+          "de": "halten",
+          "ru": "держать, владеть (активом)",
+          "note": "hat gehalten; a → ä: er hält"
+        },
+        {
+          "de": "der Fondsanteil",
+          "pl": "-e",
+          "ru": "доля (пай) в фонде"
+        },
+        {
+          "de": "der Anspruch",
+          "pl": "¨-e",
+          "ru": "право требования, претензия",
+          "note": "мн. ч. die Ansprüche; Anspruch auf + Akk."
+        },
+        {
+          "de": "innerhalb + Gen.",
+          "ru": "внутри, в рамках",
+          "note": "innerhalb einer Woche — в течение недели"
+        },
+        {
+          "de": "rechtlich",
+          "ru": "правовой, юридический"
+        },
+        {
+          "de": "die Struktur",
+          "pl": "-en",
+          "ru": "структура"
+        },
+        {
+          "de": "dagegen",
+          "ru": "напротив, зато"
+        },
+        {
+          "de": "die Bilanz",
+          "pl": "-en",
+          "ru": "баланс (бухгалтерский)"
+        },
+        {
+          "de": "beitragen zu + Dat.",
+          "ru": "способствовать, вносить вклад",
+          "note": "hat beigetragen; отделяемый: trägt bei"
+        },
+        {
+          "de": "die Konzentration",
+          "pl": "-en",
+          "ru": "концентрация"
+        },
+        {
+          "de": "der Bestand",
+          "pl": "¨-e",
+          "ru": "запас, фонд, наличие",
+          "note": "мн. ч. die Bestände"
+        },
+        {
+          "de": "alleinig",
+          "ru": "единоличный, исключительный"
+        },
+        {
+          "de": "die Kontrolle",
+          "pl": "-n",
+          "ru": "контроль, проверка"
+        },
+        {
+          "de": "der Aktionär / die Aktionärin",
+          "pl": "-e / -nen",
+          "ru": "акционер / акционерка"
+        },
+        {
+          "de": "trotzdem",
+          "ru": "тем не менее, всё равно"
+        },
+        {
+          "de": "schaffen",
+          "ru": "создавать; справляться",
+          "note": "hat geschaffen (создать) / hat geschafft (справиться)"
+        },
+        {
+          "de": "das Kapital",
+          "pl": "Sg.",
+          "ru": "капитал"
+        },
+        {
+          "de": "der Einfluss",
+          "pl": "¨-e",
+          "ru": "влияние",
+          "note": "мн. ч. die Einflüsse"
+        },
+        {
+          "de": "die Liquidität",
+          "pl": "Sg.",
+          "ru": "ликвидность"
+        },
+        {
+          "de": "die Finanzierung",
+          "pl": "-en",
+          "ru": "финансирование"
+        },
+        {
+          "de": "die Wahrnehmung",
+          "pl": "-en",
+          "ru": "восприятие"
+        },
+        {
+          "de": "die Verhandlung",
+          "pl": "-en",
+          "ru": "переговоры",
+          "note": "обычно мн. ч.: die Verhandlungen"
+        },
+        {
+          "de": "das Risiko",
+          "pl": "-en",
+          "ru": "риск",
+          "note": "мн. ч. die Risiken"
+        },
+        {
+          "de": "weiterhin",
+          "ru": "и дальше, по-прежнему"
+        },
+        {
+          "de": "außerhalb + Gen.",
+          "ru": "вне, за пределами"
+        },
+        {
+          "de": "bleiben",
+          "ru": "оставаться",
+          "note": "ist geblieben"
+        },
+        {
+          "de": "bedrohen",
+          "ru": "угрожать",
+          "note": "hat bedroht; + Akk."
+        },
+        {
+          "de": "irgendwann",
+          "ru": "когда-нибудь"
+        },
+        {
+          "de": "fundamental",
+          "ru": "фундаментальный, основной"
+        },
+        {
+          "de": "die Stimme",
+          "pl": "-n",
+          "ru": "голос",
+          "note": "eine Einheit, eine Stimme — одна единица, один голос"
+        },
+        {
+          "de": "entsprechen + Dat.",
+          "ru": "соответствовать",
+          "note": "hat entsprochen; e → i: es entspricht"
+        },
+        {
+          "de": "das Prozent",
+          "pl": "-e",
+          "ru": "процент",
+          "note": "zehn Prozent — десять процентов"
+        },
+        {
+          "de": "fremd",
+          "ru": "чужой"
+        },
+        {
+          "de": "die Unterschrift",
+          "pl": "-en",
+          "ru": "подпись"
+        },
+        {
+          "de": "erzeugen",
+          "ru": "создавать, производить",
+          "note": "hat erzeugt"
+        },
+        {
+          "de": "beliebig",
+          "ru": "любой, произвольный"
+        },
+        {
+          "de": "ungültig",
+          "ru": "недействительный"
+        },
+        {
+          "de": "indirekt",
+          "ru": "косвенно"
+        },
+        {
+          "de": "gefährlich",
+          "ru": "опасный"
+        },
+        {
+          "de": "der Kunde / die Kundin",
+          "pl": "-n / -nen",
+          "ru": "клиент / клиентка"
+        },
+        {
+          "de": "die Version",
+          "pl": "-en",
+          "ru": "версия"
+        },
+        {
+          "de": "unterstützen",
+          "ru": "поддерживать",
+          "note": "hat unterstützt; неотделяемый"
+        },
+        {
+          "de": "die Bedingung",
+          "pl": "-en",
+          "ru": "условие",
+          "note": "unter welchen Bedingungen — на каких условиях"
+        },
+        {
+          "de": "die Auszahlung",
+          "pl": "-en",
+          "ru": "выплата, вывод средств"
+        },
+        {
+          "de": "möglich",
+          "ru": "возможный"
+        },
+        {
+          "de": "in dieser Hinsicht",
+          "ru": "в этом отношении"
+        },
+        {
+          "de": "wachsam",
+          "ru": "бдительный"
+        },
+        {
+          "de": "jeglich",
+          "ru": "всякий, любой"
+        },
+        {
+          "de": "die Gefahr",
+          "pl": "-en",
+          "ru": "опасность"
+        },
+        {
+          "de": "gefeit sein vor + Dat.",
+          "ru": "быть застрахованным от",
+          "note": "ist gewesen"
+        },
+        {
+          "de": "der Akteur",
+          "pl": "-e",
+          "ru": "участник, игрок"
+        },
+        {
+          "de": "dereinst",
+          "ru": "когда-нибудь (книжн.)"
+        },
+        {
+          "de": "unterlaufen",
+          "ru": "обойти, подорвать",
+          "note": "hat unterlaufen; неотделяемый"
+        },
+        {
+          "de": "verdienen",
+          "ru": "заслуживать; зарабатывать",
+          "note": "hat verdient"
+        },
+        {
+          "de": "weiterexistieren",
+          "ru": "продолжать существовать",
+          "note": "hat weiterexistiert"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wie beurteilst du diese Entwicklung?",
+          "ru": "Как ты оцениваешь это развитие событий?"
+        },
+        {
+          "de": "Beide Modelle tragen zur Konzentration bei.",
+          "ru": "Обе модели способствуют концентрации."
+        },
+        {
+          "de": "Trotzdem schafft Kapital Einfluss.",
+          "ru": "Тем не менее капитал создаёт влияние."
+        },
+        {
+          "de": "in wenigen Händen",
+          "ru": "в немногих руках"
+        },
+        {
+          "de": "Nicht direkt.",
+          "ru": "Не напрямую."
+        },
+        {
+          "de": "unter welchen Bedingungen",
+          "ru": "на каких условиях"
+        },
+        {
+          "de": "Das hätte es nicht verdient.",
+          "ru": "Оно бы этого не заслуживало."
+        }
+      ],
+      "tip": "innerhalb / außerhalb + Genitiv: innerhalb einer Struktur, außerhalb solcher Institutionen. beitragen zu + Dat.: zur (= zu der) Konzentration. trotzdem в начале — глагол сразу на 2-м месте: Trotzdem schafft Kapital Einfluss. Условие без wenn — глагол на первом месте: Bleibt die Community nicht wachsam, ist … = Wenn die Community nicht wachsam bleibt, … Sollten …, hätte … — «если бы вдруг …, то …»."
+    },
+    {
+      "title": "Spekulation",
+      "ru": "Спекуляция",
+      "words": [
+        {
+          "de": "halten für + Akk.",
+          "ru": "считать (кем-то, чем-то)",
+          "note": "hat gehalten; Ich halte das für richtig. — Я считаю это правильным."
+        },
+        {
+          "de": "vor allem",
+          "ru": "прежде всего"
+        },
+        {
+          "de": "die Spekulation",
+          "pl": "-en",
+          "ru": "спекуляция"
+        },
+        {
+          "de": "das Spekulationsobjekt",
+          "pl": "-e",
+          "ru": "объект спекуляции"
+        },
+        {
+          "de": "die Preisfindung",
+          "pl": "Sg.",
+          "ru": "ценообразование"
+        },
+        {
+          "de": "sinnvoll",
+          "ru": "разумный, имеющий смысл"
+        },
+        {
+          "de": "falls",
+          "ru": "в случае если"
+        },
+        {
+          "de": "erfolgreich",
+          "ru": "успешный"
+        },
+        {
+          "de": "gleichzeitig",
+          "ru": "одновременно, в то же время"
+        },
+        {
+          "de": "die Website",
+          "pl": "-s",
+          "ru": "сайт"
+        },
+        {
+          "de": "ausdrücklich",
+          "ru": "прямо, явно"
+        },
+        {
+          "de": "das Investment",
+          "pl": "-s",
+          "ru": "инвестиция"
+        },
+        {
+          "de": "bewerben",
+          "ru": "рекламировать; sich bewerben — подавать заявку",
+          "note": "hat beworben; e → i: er bewirbt"
+        },
+        {
+          "de": "erkennen",
+          "ru": "распознать, понять",
+          "note": "hat erkannt"
+        },
+        {
+          "de": "sich verstärken",
+          "ru": "усиливаться",
+          "note": "hat sich verstärkt"
+        },
+        {
+          "de": "die Preisspirale",
+          "pl": "-n",
+          "ru": "ценовая спираль"
+        },
+        {
+          "de": "kaufen",
+          "ru": "покупать",
+          "note": "hat gekauft"
+        },
+        {
+          "de": "steigen",
+          "ru": "расти, подниматься",
+          "note": "ist gestiegen"
+        },
+        {
+          "de": "plötzlich",
+          "ru": "внезапно"
+        },
+        {
+          "de": "aufhören",
+          "ru": "прекращаться, переставать",
+          "note": "hat aufgehört; отделяемый: Es hört auf."
+        },
+        {
+          "de": "die Aufmerksamkeit",
+          "pl": "-en",
+          "ru": "внимание"
+        },
+        {
+          "de": "früh",
+          "ru": "ранний"
+        },
+        {
+          "de": "die Phase",
+          "pl": "-n",
+          "ru": "фаза, этап"
+        },
+        {
+          "de": "überleben",
+          "ru": "пережить, выжить",
+          "note": "hat überlebt; неотделяемый"
+        },
+        {
+          "de": "praktisch",
+          "ru": "практический"
+        },
+        {
+          "de": "der Nutzen",
+          "pl": "Sg.",
+          "ru": "польза"
+        },
+        {
+          "de": "der Treibstoff",
+          "pl": "-e",
+          "ru": "топливо"
+        },
+        {
+          "de": "das Ziel",
+          "pl": "-e",
+          "ru": "цель"
+        },
+        {
+          "de": "kennen",
+          "ru": "знать (быть знакомым)",
+          "note": "hat gekannt"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Viele halten Bitcoin vor allem für ein Spekulationsobjekt.",
+          "ru": "Многие считают биткойн прежде всего объектом спекуляции."
+        },
+        {
+          "de": "von Anfang an",
+          "ru": "с самого начала"
+        },
+        {
+          "de": "Menschen kaufen, weil der Preis steigt.",
+          "ru": "Люди покупают, потому что цена растёт."
+        },
+        {
+          "de": "Spekulation ist Treibstoff, nicht Ziel.",
+          "ru": "Спекуляция — топливо, а не цель."
+        }
+      ],
+      "tip": "Konjunktiv I в косвенной речи: Ich schrieb, es könne sinnvoll sein — я писал, что это может быть разумно. Причастие как прилагательное: eine sich selbst verstärkende Preisspirale — самоусиливающаяся спираль. halten für = считать; просто halten = держать."
+    },
+    {
+      "title": "Missverständnisse",
+      "ru": "Заблуждения",
+      "words": [
+        {
+          "de": "verstehen",
+          "ru": "понимать",
+          "note": "hat verstanden; etw. falsch verstehen — понять неправильно"
+        },
+        {
+          "de": "überzeugt",
+          "ru": "убеждённый"
+        },
+        {
+          "de": "der Anhänger / die Anhängerin",
+          "pl": "- / -nen",
+          "ru": "сторонник / сторонница",
+          "note": "ещё: прицеп; брелок"
+        },
+        {
+          "de": "falsch",
+          "ru": "неправильный, ложный"
+        },
+        {
+          "de": "folgen aus + Dat.",
+          "ru": "следовать из",
+          "note": "ist gefolgt; Daraus folgt, dass … — Из этого следует, что …"
+        },
+        {
+          "de": "dezentral",
+          "ru": "децентрализованный"
+        },
+        {
+          "de": "organisieren",
+          "ru": "организовывать",
+          "note": "hat organisiert"
+        },
+        {
+          "de": "gleichmäßig",
+          "ru": "равномерно"
+        },
+        {
+          "de": "verteilen",
+          "ru": "распределять",
+          "note": "hat verteilt"
+        },
+        {
+          "de": "fest",
+          "ru": "фиксированный, твёрдый"
+        },
+        {
+          "de": "die Menge",
+          "pl": "-n",
+          "ru": "количество, масса",
+          "note": "eine Menge an + Dat. — количество чего-то"
+        },
+        {
+          "de": "das Basisgeld",
+          "pl": "Sg.",
+          "ru": "базовые деньги"
+        },
+        {
+          "de": "weder … noch",
+          "ru": "ни … ни"
+        },
+        {
+          "de": "aufbauen auf + Dat.",
+          "ru": "строить на чём-то",
+          "note": "hat aufgebaut; отделяемый"
+        },
+        {
+          "de": "weiter",
+          "ru": "дальнейший, ещё один",
+          "note": "ein weiterer Fehler — ещё одна ошибка"
+        },
+        {
+          "de": "die Vorstellung",
+          "pl": "-en",
+          "ru": "представление"
+        },
+        {
+          "de": "der Satz",
+          "pl": "¨-e",
+          "ru": "фраза, предложение",
+          "note": "мн. ч. die Sätze"
+        },
+        {
+          "de": "bereits",
+          "ru": "уже"
+        },
+        {
+          "de": "beantworten",
+          "ru": "отвечать на",
+          "note": "hat beantwortet; + Akk.: eine Frage beantworten"
+        },
+        {
+          "de": "die Idee",
+          "pl": "-n",
+          "ru": "идея"
+        },
+        {
+          "de": "der Kritiker / die Kritikerin",
+          "pl": "- / -nen",
+          "ru": "критик"
+        },
+        {
+          "de": "manche",
+          "ru": "некоторые"
+        },
+        {
+          "de": "angreifen",
+          "ru": "нападать, критиковать",
+          "note": "hat angegriffen; отделяемый: Sie greifen an."
+        },
+        {
+          "de": "gar nicht",
+          "ru": "вовсе не, совсем не"
+        },
+        {
+          "de": "nutzlos",
+          "ru": "бесполезный"
+        },
+        {
+          "de": "der Rechenaufwand",
+          "pl": "Sg.",
+          "ru": "вычислительные затраты"
+        },
+        {
+          "de": "ordnen",
+          "ru": "упорядочивать",
+          "note": "hat geordnet"
+        },
+        {
+          "de": "die Änderung",
+          "pl": "-en",
+          "ru": "изменение"
+        },
+        {
+          "de": "teuer",
+          "ru": "дорогой"
+        },
+        {
+          "de": "die Sicherheit",
+          "pl": "-en",
+          "ru": "безопасность, надёжность"
+        },
+        {
+          "de": "wirtschaftlich",
+          "ru": "экономический"
+        },
+        {
+          "de": "die Kosten",
+          "pl": "Pl.",
+          "ru": "расходы, затраты"
+        },
+        {
+          "de": "diskutieren über + Akk.",
+          "ru": "обсуждать, спорить о",
+          "note": "hat diskutiert"
+        },
+        {
+          "de": "rechtfertigen",
+          "ru": "оправдывать",
+          "note": "hat gerechtfertigt; неотделяемый"
+        },
+        {
+          "de": "die Funktion",
+          "pl": "-en",
+          "ru": "функция"
+        },
+        {
+          "de": "korrekt",
+          "ru": "правильно, корректно"
+        },
+        {
+          "de": "beschreiben",
+          "ru": "описывать",
+          "note": "hat beschrieben"
+        },
+        {
+          "de": "fehlend",
+          "ru": "отсутствующий"
+        },
+        {
+          "de": "inner",
+          "ru": "внутренний",
+          "note": "der innere Wert — внутренняя ценность"
+        },
+        {
+          "de": "bedeuten",
+          "ru": "означать",
+          "note": "hat bedeutet"
+        },
+        {
+          "de": "der Geldwert",
+          "pl": "-e",
+          "ru": "денежная стоимость"
+        },
+        {
+          "de": "übertragbar",
+          "ru": "передаваемый, переносимый"
+        },
+        {
+          "de": "erhalten",
+          "ru": "получать; сохранять",
+          "note": "hat erhalten; a → ä: er erhält"
+        },
+        {
+          "de": "zukünftig",
+          "ru": "будущий"
+        },
+        {
+          "de": "die Verwendbarkeit",
+          "pl": "Sg.",
+          "ru": "пригодность к использованию"
+        },
+        {
+          "de": "die Kritik",
+          "pl": "-en",
+          "ru": "критика"
+        },
+        {
+          "de": "wirklich",
+          "ru": "настоящий, действительно"
+        },
+        {
+          "de": "die Annahme",
+          "pl": "-n",
+          "ru": "предположение, допущение"
+        },
+        {
+          "de": "untersuchen",
+          "ru": "исследовать, изучать",
+          "note": "hat untersucht; неотделяемый"
+        },
+        {
+          "de": "vereinfacht",
+          "ru": "упрощённый"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Was verstehen sie falsch?",
+          "ru": "Что они понимают неправильно?"
+        },
+        {
+          "de": "Daraus folgt aber kein garantierter Preis.",
+          "ru": "Но из этого не следует гарантированная цена."
+        },
+        {
+          "de": "weder Banken noch Kredite noch Finanzkrisen",
+          "ru": "ни банки, ни кредиты, ни финансовые кризисы"
+        },
+        {
+          "de": "Ein weiterer Fehler ist …",
+          "ru": "Ещё одна ошибка — …"
+        },
+        {
+          "de": "Behauptungen, die Bitcoin gar nicht macht",
+          "ru": "утверждения, которых биткойн вовсе не делает"
+        },
+        {
+          "de": "Man kann darüber diskutieren, ob …",
+          "ru": "Можно спорить о том, …"
+        },
+        {
+          "de": "den Nutzen rechtfertigen",
+          "ru": "оправдывать пользу"
+        }
+      ],
+      "tip": "weder … noch = ни … ни (отрицание nicht уже не нужно). Konjunktiv I после Vorstellung: die Vorstellung, jede Frage sei beantwortet — мнение, будто каждый вопрос уже решён. Daraus folgt — «из этого следует»: da(r) + aus. darüber …, ob … — «о том, …ли»: Man kann darüber diskutieren, ob der Aufwand sich lohnt. -bar = «можно»: übertragbar, verwendbar."
+    },
+    {
+      "title": "In zwanzig Jahren",
+      "ru": "Через двадцать лет",
+      "words": [
+        {
+          "de": "stehen",
+          "ru": "стоять; быть (в каком-то положении)",
+          "note": "hat gestanden; Wo wird Bitcoin stehen? — Где будет биткойн?"
+        },
+        {
+          "de": "entweder … oder",
+          "ru": "либо … либо"
+        },
+        {
+          "de": "das Transaktionsvolumen",
+          "pl": "-",
+          "ru": "объём транзакций",
+          "note": "мн. ч. тоже die Transaktionsvolumen"
+        },
+        {
+          "de": "keines",
+          "ru": "ни одного, никакого",
+          "note": "здесь: kein Volumen → keines"
+        },
+        {
+          "de": "auf einem guten Weg sein",
+          "ru": "быть на верном пути",
+          "note": "ist gewesen"
+        },
+        {
+          "de": "der Leser / die Leserin",
+          "pl": "- / -nen",
+          "ru": "читатель / читательница"
+        },
+        {
+          "de": "die Neuemission",
+          "pl": "-en",
+          "ru": "новая эмиссия, выпуск"
+        },
+        {
+          "de": "gering",
+          "ru": "незначительный, малый"
+        },
+        {
+          "de": "eine Rolle spielen",
+          "ru": "играть роль",
+          "note": "hat gespielt"
+        },
+        {
+          "de": "die Gebühr",
+          "pl": "-en",
+          "ru": "сбор, комиссия, плата",
+          "note": "Rundfunkgebühr — плата за радио и ТВ"
+        },
+        {
+          "de": "der Gebührenmarkt",
+          "pl": "¨-e",
+          "ru": "рынок комиссий",
+          "note": "мн. ч. die Gebührenmärkte"
+        },
+        {
+          "de": "wesentlich",
+          "ru": "существенно, значительно"
+        },
+        {
+          "de": "tragen",
+          "ru": "нести, нести на себе",
+          "note": "hat getragen; a → ä: er trägt"
+        },
+        {
+          "de": "das Sicherheitsmodell",
+          "pl": "-e",
+          "ru": "модель безопасности"
+        },
+        {
+          "de": "sich verändern",
+          "ru": "изменяться",
+          "note": "hat sich verändert"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wo wird Bitcoin in zwanzig Jahren stehen?",
+          "ru": "Где будет биткойн через двадцать лет?"
+        },
+        {
+          "de": "entweder sehr groß oder gar nicht",
+          "ru": "либо очень большой, либо никакой"
+        },
+        {
+          "de": "Das soll jeder selbst beurteilen.",
+          "ru": "Пусть каждый судит сам."
+        },
+        {
+          "de": "Das spielt nur noch eine geringe Rolle.",
+          "ru": "Это играет уже лишь незначительную роль."
+        }
+      ],
+      "tip": "Futur I: werden + Infinitiv — wird stehen, wird spielen. С модальным: wird sich verändern müssen — придётся измениться. Konjunktiv I в пересказе: Ich schrieb, Bitcoin werde … haben — я писал, что у биткойна будет …"
+    },
+    {
+      "title": "Bonus: Wortgeschichten",
+      "ru": "Как устроены слова",
+      "words": [
+        {
+          "de": "Unternehmen",
+          "ru": "unternehmen — «предпринимать» (unter + nehmen: «взять на себя»), как русское пред-при-ятие"
+        },
+        {
+          "de": "Anspruch",
+          "ru": "an + der Spruch (изречение) ← sprechen — «заговорить о своём», заявить права"
+        },
+        {
+          "de": "Wahrnehmung",
+          "ru": "wahr (истинный; старое «внимание») + nehmen — «принимать во внимание», восприятие"
+        },
+        {
+          "de": "Einfluss",
+          "ru": "ein + der Fluss (поток) ← fließen — «втекание», как русское в-лияние (лить)!"
+        },
+        {
+          "de": "trotzdem (Herkunft)",
+          "ru": "trotz (вопреки) + dem — «вопреки этому»"
+        },
+        {
+          "de": "Unterschrift",
+          "ru": "unter (под) + die Schrift (написанное) — «подписанное внизу», как русское под-пись"
+        },
+        {
+          "de": "Bedingung",
+          "ru": "от bedingen — «оговаривать» (das Ding в старом смысле — «суд, сделка»)"
+        },
+        {
+          "de": "gefeit",
+          "ru": "от die Fee (фея): «заколдованный феей», то есть неуязвимый"
+        },
+        {
+          "de": "wachsam (Herkunft)",
+          "ru": "wachen (бодрствовать) + -sam (как langsam) — «бодрствующий»"
+        },
+        {
+          "de": "verdienen (Herkunft)",
+          "ru": "ver- + dienen (служить) — «выслужить»: и заработать, и заслужить"
+        },
+        {
+          "de": "Treibstoff",
+          "ru": "treiben (гнать, толкать) + der Stoff (вещество) — «толкающее вещество»"
+        },
+        {
+          "de": "Aufmerksamkeit",
+          "ru": "auf + merken (замечать) + -sam + -keit — «замечание наверх», внимание"
+        },
+        {
+          "de": "überleben (Herkunft)",
+          "ru": "über (через) + leben — «прожить через» беду, пере-жить"
+        },
+        {
+          "de": "ausdrücklich (Herkunft)",
+          "ru": "der Ausdruck (выражение) ← aus + drücken (давить) — «выдавленный наружу», ясно выраженный"
+        },
+        {
+          "de": "Preisfindung",
+          "ru": "der Preis + finden — «нахождение цены»"
+        },
+        {
+          "de": "Anhänger",
+          "ru": "an + hängen — «тот, кто висит на ком-то»: сторонник, прицеп и брелок"
+        },
+        {
+          "de": "Vorstellung",
+          "ru": "vor (перед) + stellen (ставить) — «поставить перед глазами»: представление, как по-русски пред-ставить"
+        },
+        {
+          "de": "gleichmäßig (Herkunft)",
+          "ru": "gleich (одинаковый) + das Maß (мера) — «одной мерой»"
+        },
+        {
+          "de": "überzeugt (Herkunft)",
+          "ru": "über + zeugen (свидетельствовать) — «пересвидетельствованный», убеждённый"
+        },
+        {
+          "de": "rechtfertigen (Herkunft)",
+          "ru": "recht (правильный) + fertigen (изготавливать) — «сделать правильным», оправдать"
+        },
+        {
+          "de": "angreifen (Herkunft)",
+          "ru": "an + greifen (хватать) — «схватиться за», напасть"
+        },
+        {
+          "de": "Annahme",
+          "ru": "an + nehmen — «принятое» без доказательств, допущение"
+        },
+        {
+          "de": "Kosten",
+          "ru": "от лат. constare — «стоить»; отсюда же англ. cost"
+        },
+        {
+          "de": "Gebühr",
+          "ru": "от gebühren — «причитаться»: то, что тебе положено заплатить"
+        },
+        {
+          "de": "wesentlich (Herkunft)",
+          "ru": "das Wesen (суть, сущность) + -lich — «по существу», существенно"
+        },
+        {
+          "de": "entweder",
+          "ru": "из старого eindeweder — «одно из двух» (ein + weder)"
+        }
+      ]
+    }
+  ]
+}

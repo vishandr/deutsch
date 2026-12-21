@@ -1,0 +1,970 @@
+{
+  "id": "b1-bitcoin-interview-2",
+  "title": "B1 · Bitcoin-Interview 2: Geld und Macht",
+  "subtitle": "Журнальная статья: вымышленное интервью с Сатоши Накамото",
+  "type": "vocab",
+  "sections": [
+    {
+      "title": "Was ist Geld?",
+      "ru": "Что такое деньги",
+      "words": [
+        {
+          "de": "das Geld",
+          "ru": "деньги",
+          "note": "в немецком единственное число!"
+        },
+        {
+          "de": "bereit sein, etw. zu tun",
+          "ru": "быть готовым что-то сделать",
+          "note": "ist gewesen; die Bereitschaft — готовность"
+        },
+        {
+          "de": "behandeln als + Akk.",
+          "ru": "обращаться с чем-то как с …, считать чем-то",
+          "note": "hat behandelt; ещё: лечить (Arzt behandelt Patienten)"
+        },
+        {
+          "de": "das Tauschmittel",
+          "pl": "-",
+          "ru": "средство обмена"
+        },
+        {
+          "de": "tauschen",
+          "ru": "обменивать, менять",
+          "note": "hat getauscht; der Tausch — обмен"
+        },
+        {
+          "de": "gesellschaftlich",
+          "ru": "общественный, социальный",
+          "note": "die Gesellschaft — общество; также фирма (GmbH!)"
+        },
+        {
+          "de": "das Versprechen",
+          "pl": "-",
+          "ru": "обещание",
+          "note": "от versprechen"
+        },
+        {
+          "de": "die Form",
+          "pl": "-en",
+          "ru": "форма",
+          "note": "eine Form von … — форма чего-то"
+        },
+        {
+          "de": "die Macht",
+          "pl": "¨-e",
+          "ru": "власть, сила",
+          "note": "mächtig — могущественный; мн. ч. die Mächte"
+        },
+        {
+          "de": "knapp",
+          "ru": "дефицитный, редкий; едва, впритык",
+          "note": "knapp 10 Euro — почти 10 евро"
+        },
+        {
+          "de": "das Gut",
+          "pl": "¨-er",
+          "ru": "благо, товар; имение",
+          "note": "ein knappes Gut — редкий ресурс; мн. ч. die Güter"
+        },
+        {
+          "de": "verwenden",
+          "ru": "использовать, применять",
+          "note": "hat verwendet"
+        },
+        {
+          "de": "erwarten",
+          "ru": "ожидать",
+          "note": "hat erwartet"
+        },
+        {
+          "de": "anerkennen",
+          "ru": "признавать",
+          "note": "hat anerkannt; отделяемый: erkennt an; trennbar: erkennt an, anerkannt"
+        },
+        {
+          "de": "in diesem Sinn",
+          "ru": "в этом смысле"
+        },
+        {
+          "de": "die Koordination",
+          "ru": "координация"
+        },
+        {
+          "de": "jedoch",
+          "ru": "однако"
+        },
+        {
+          "de": "einlösen",
+          "ru": "погашать, выкупать; обналичивать (чек)",
+          "note": "hat eingelöst; ein Versprechen einlösen — сдержать обещание"
+        },
+        {
+          "de": "das Einlöseversprechen",
+          "ru": "обязательство выкупа (обменять на что-то)"
+        },
+        {
+          "de": "der Staat",
+          "pl": "-en",
+          "ru": "государство"
+        },
+        {
+          "de": "garantieren",
+          "ru": "гарантировать",
+          "note": "hat garantiert"
+        },
+        {
+          "de": "gegen etw. tauschen",
+          "ru": "обменять на что-то",
+          "note": "hat getauscht"
+        },
+        {
+          "de": "bestimmt",
+          "ru": "определённый; наверняка"
+        },
+        {
+          "de": "gelten",
+          "ru": "действовать, быть в силе",
+          "note": "gilt, galt, hat gegolten"
+        },
+        {
+          "de": "solange",
+          "ru": "пока, до тех пор пока"
+        },
+        {
+          "de": "durchsetzen",
+          "ru": "добиваться выполнения, проводить в жизнь",
+          "note": "hat durchgesetzt; отделяемый: setzt durch; trennbar: setzt durch"
+        },
+        {
+          "de": "dort, wo …",
+          "ru": "там, где …"
+        },
+        {
+          "de": "während + Gen.",
+          "ru": "во время",
+          "note": "während des Spiels"
+        },
+        {
+          "de": "entfernen",
+          "ru": "удалять, убирать",
+          "note": "hat entfernt"
+        },
+        {
+          "de": "grundsätzlich",
+          "ru": "в принципе, принципиально"
+        },
+        {
+          "de": "die Behauptung",
+          "pl": "-en",
+          "ru": "утверждение",
+          "note": "behaupten — утверждать"
+        },
+        {
+          "de": "das Dazutun",
+          "ru": "участие, содействие",
+          "note": "ohne Dazutun — без участия"
+        },
+        {
+          "de": "mächtig",
+          "ru": "могущественный",
+          "note": "die Mächtigsten — самые могущественные"
+        },
+        {
+          "de": "funktionieren",
+          "ru": "работать, функционировать",
+          "note": "hat funktioniert"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Geld ist das, was Menschen bereit sind, als Geld zu behandeln.",
+          "ru": "Деньги — это то, что люди готовы считать деньгами."
+        },
+        {
+          "de": "Ich bin bereit, mehr zu arbeiten.",
+          "ru": "Я готов больше работать."
+        },
+        {
+          "de": "Was ist Geld für dich?",
+          "ru": "Что для тебя деньги?"
+        },
+        {
+          "de": "In diesem Sinn …",
+          "ru": "В этом смысле …"
+        },
+        {
+          "de": "Die Regeln gelten, solange die Teilnehmer sie durchsetzen.",
+          "ru": "Правила действуют, пока участники их соблюдают."
+        },
+        {
+          "de": "Das wäre eine große Behauptung.",
+          "ru": "Это было бы громким заявлением."
+        }
+      ],
+      "tip": "das, was … — «то, что …». während + Genitiv: während des Spiels. «Das wäre …» — Konjunktiv II: «это было бы». Прилагательное в превосходной степени как существительное: die Mächtigsten — самые могущественные (люди). solange / wenn / dass — глагол в конце."
+    },
+    {
+      "title": "Gold oder Währung?",
+      "ru": "Золото или валюта?",
+      "words": [
+        {
+          "de": "betrachten als + Akk.",
+          "ru": "рассматривать как, считать",
+          "note": "hat betrachtet; betrachten — также разглядывать"
+        },
+        {
+          "de": "eher",
+          "ru": "скорее"
+        },
+        {
+          "de": "das Zahlungsmittel",
+          "pl": "-",
+          "ru": "платёжное средство"
+        },
+        {
+          "de": "digital",
+          "ru": "цифровой"
+        },
+        {
+          "de": "das Gold",
+          "ru": "золото"
+        },
+        {
+          "de": "die Währung",
+          "pl": "-en",
+          "ru": "валюта"
+        },
+        {
+          "de": "die Reservewährung",
+          "pl": "-en",
+          "ru": "резервная валюта"
+        },
+        {
+          "de": "völlig",
+          "ru": "совершенно, полностью"
+        },
+        {
+          "de": "etwas anderes",
+          "ru": "что-то другое",
+          "note": "etwas völlig anderes — нечто совсем иное"
+        },
+        {
+          "de": "elektronisch",
+          "ru": "электронный"
+        },
+        {
+          "de": "das Bargeld",
+          "ru": "наличные деньги",
+          "note": "bar bezahlen — платить наличными"
+        },
+        {
+          "de": "betiteln",
+          "ru": "озаглавить, назвать",
+          "note": "hat betitelt"
+        },
+        {
+          "de": "der Titel",
+          "pl": "-",
+          "ru": "заголовок, название"
+        },
+        {
+          "de": "schicken an + Akk.",
+          "ru": "отправлять кому-то",
+          "note": "hat geschickt"
+        },
+        {
+          "de": "von etw. ist die Rede",
+          "ru": "речь идёт о чём-то",
+          "note": "war die Rede von … — речь шла о …"
+        },
+        {
+          "de": "die Drittpartei",
+          "pl": "-en",
+          "ru": "третья сторона",
+          "note": "= der Dritte"
+        },
+        {
+          "de": "endgültig",
+          "ru": "окончательный"
+        },
+        {
+          "de": "überbewerten",
+          "ru": "переоценивать",
+          "note": "hat überbewertet; неотделяемый; untrennbar: überbewertet"
+        },
+        {
+          "de": "entscheidend",
+          "ru": "решающий, главный",
+          "note": "Entscheidend ist, dass … — главное, что …"
+        },
+        {
+          "de": "was … anbelangt",
+          "ru": "что касается …",
+          "note": "= was … betrifft"
+        },
+        {
+          "de": "erinnern an + Akk.",
+          "ru": "напоминать о / быть похожим на",
+          "note": "hat erinnert"
+        },
+        {
+          "de": "das Edelmetall",
+          "pl": "-e",
+          "ru": "драгоценный металл"
+        },
+        {
+          "de": "letztlich",
+          "ru": "в конечном счёте"
+        },
+        {
+          "de": "entscheiden",
+          "ru": "решать",
+          "note": "entschied, hat entschieden; die Entscheidung — решение"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Betrachtest du Bitcoin eher als Zahlungsmittel oder als digitales Gold?",
+          "ru": "Ты считаешь биткойн скорее платёжным средством или цифровым золотом?"
+        },
+        {
+          "de": "etwas völlig anderes",
+          "ru": "нечто совершенно иное"
+        },
+        {
+          "de": "Man sollte das nicht überbewerten.",
+          "ru": "Не стоит это переоценивать."
+        },
+        {
+          "de": "Entscheidend ist, dass …",
+          "ru": "Главное — что …"
+        },
+        {
+          "de": "Was die Ausgabe anbelangt, so …",
+          "ru": "Что касается выпуска, то …"
+        },
+        {
+          "de": "Letztlich entscheiden die Nutzer.",
+          "ru": "В конечном счёте решают пользователи."
+        }
+      ],
+      "tip": "betrachten als + Akk.: Ich betrachte ihn als Freund. После etwas прилагательное пишется с большой буквы и с окончанием -es: etwas anderes, etwas Neues, etwas Gutes. «Man sollte …» — Konjunktiv II от sollen: «следовало бы, стоит». «Was X anbelangt, so …» — книжная рамка «что касается X, то …»; после so глагол сразу: so erinnert Bitcoin …"
+    },
+    {
+      "title": "21 Millionen",
+      "ru": "Почему 21 миллион",
+      "words": [
+        {
+          "de": "beschränken auf + Akk.",
+          "ru": "ограничивать (до)",
+          "note": "hat beschränkt; beschränkt — ограниченный (GmbH: mit beschränkter Haftung)"
+        },
+        {
+          "de": "die Million",
+          "pl": "-en",
+          "ru": "миллион"
+        },
+        {
+          "de": "die Offenbarung",
+          "pl": "-en",
+          "ru": "откровение"
+        },
+        {
+          "de": "die Designentscheidung",
+          "pl": "-en",
+          "ru": "проектное решение"
+        },
+        {
+          "de": "die Unsicherheit",
+          "pl": "-en",
+          "ru": "неопределённость, неуверенность",
+          "note": "unter Unsicherheit — в условиях неопределённости"
+        },
+        {
+          "de": "liegen darin, dass …",
+          "ru": "заключаться в том, что …",
+          "note": "hat gelegen"
+        },
+        {
+          "de": "die Zahl",
+          "pl": "-en",
+          "ru": "число"
+        },
+        {
+          "de": "mathematisch",
+          "ru": "математический"
+        },
+        {
+          "de": "heilig",
+          "ru": "святой, священный"
+        },
+        {
+          "de": "das Bedürfnis",
+          "pl": "-se",
+          "ru": "потребность"
+        },
+        {
+          "de": "anpassen + Dat.",
+          "ru": "подгонять под, приспосабливать к",
+          "note": "hat angepasst; отделяемый; trennbar: passt an, angepasst; sich anpassen — приспособиться"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Warum hast du Bitcoin auf 21 Millionen Einheiten beschränkt?",
+          "ru": "Почему ты ограничил биткойн 21 миллионом единиц?"
+        },
+        {
+          "de": "eine Entscheidung unter Unsicherheit",
+          "ru": "решение в условиях неопределённости"
+        },
+        {
+          "de": "Der Wert liegt nicht darin, dass …, sondern darin, dass …",
+          "ru": "Ценность не в том, что …, а в том, что …"
+        },
+        {
+          "de": "den eigenen Bedürfnissen anpassen",
+          "ru": "подогнать под собственные нужды"
+        }
+      ],
+      "tip": "darin, dass … — «в том, что …»: da(r) + предлог заранее указывает на придаточное. «als ob / dass … heilig wäre» — Konjunktiv II: «будто бы священно» — автор отрицает это. anpassen + Dativ: etw. den Bedürfnissen anpassen."
+    },
+    {
+      "title": "Geld ohne Staat",
+      "ru": "Деньги без государства",
+      "words": [
+        {
+          "de": "verwalten",
+          "ru": "управлять, администрировать",
+          "note": "hat verwaltet; die Verwaltung — администрация, управление"
+        },
+        {
+          "de": "unabhängig von + Dat.",
+          "ru": "независимо от, независимый от"
+        },
+        {
+          "de": "politisch",
+          "ru": "политический"
+        },
+        {
+          "de": "das Protokoll",
+          "pl": "-e",
+          "ru": "протокол"
+        },
+        {
+          "de": "das Angebot",
+          "pl": "-e",
+          "ru": "предложение (товара, денег)",
+          "note": "Angebot und Nachfrage — спрос и предложение"
+        },
+        {
+          "de": "die Konjunktur",
+          "ru": "экономическая конъюнктура"
+        },
+        {
+          "de": "der Preis",
+          "pl": "-e",
+          "ru": "цена; приз"
+        },
+        {
+          "de": "die Bevölkerung",
+          "ru": "население"
+        },
+        {
+          "de": "das Wachstum",
+          "ru": "рост",
+          "note": "das Bevölkerungswachstum — рост населения"
+        },
+        {
+          "de": "theoretisch",
+          "ru": "теоретически"
+        },
+        {
+          "de": "programmieren",
+          "ru": "программировать",
+          "note": "hat programmiert"
+        },
+        {
+          "de": "dessen",
+          "ru": "чей, которого (род. п.)",
+          "note": "ein System, dessen Geldmenge … — система, денежная масса которой …"
+        },
+        {
+          "de": "die Geldmenge",
+          "ru": "денежная масса"
+        },
+        {
+          "de": "steuern",
+          "ru": "управлять, регулировать",
+          "note": "hat gesteuert; die Steuer — налог; das Steuer — руль"
+        },
+        {
+          "de": "meines Wissens",
+          "ru": "насколько я знаю"
+        },
+        {
+          "de": "die Instanz",
+          "pl": "-en",
+          "ru": "инстанция"
+        },
+        {
+          "de": "das Ausmaß",
+          "ru": "масштаб, размер",
+          "note": "in welchem Ausmaß — в каком объёме"
+        },
+        {
+          "de": "die Anpassung",
+          "pl": "-en",
+          "ru": "корректировка, приспособление"
+        },
+        {
+          "de": "vermeiden",
+          "ru": "избегать",
+          "note": "vermied, hat vermieden"
+        },
+        {
+          "de": "die Erwartung",
+          "pl": "-en",
+          "ru": "ожидание"
+        },
+        {
+          "de": "die Kryptografie",
+          "ru": "криптография"
+        },
+        {
+          "de": "verschwinden",
+          "ru": "исчезать",
+          "note": "verschwand, ist verschwunden; etw. verschwinden lassen — заставить исчезнуть"
+        },
+        {
+          "de": "zumindest",
+          "ru": "по крайней мере"
+        },
+        {
+          "de": "das Terrain",
+          "ru": "территория, поле (действия)"
+        },
+        {
+          "de": "entziehen + Dat.",
+          "ru": "отнимать у кого-то, лишать",
+          "note": "hat entzogen; jdm. etw. entziehen"
+        },
+        {
+          "de": "gewinnen über + Akk.",
+          "ru": "одержать верх над",
+          "note": "hat gewonnen; обычно gewinnen gegen — выиграть у"
+        },
+        {
+          "de": "gängig",
+          "ru": "распространённый, ходовой"
+        },
+        {
+          "de": "die Geschichte",
+          "pl": "-n",
+          "ru": "история"
+        },
+        {
+          "de": "liefern",
+          "ru": "поставлять, давать",
+          "note": "hat geliefert"
+        },
+        {
+          "de": "selten",
+          "ru": "редко"
+        },
+        {
+          "de": "sauber",
+          "ru": "чистый, аккуратный"
+        },
+        {
+          "de": "das Endspiel",
+          "pl": "-e",
+          "ru": "эндшпиль, финал"
+        },
+        {
+          "de": "staatlich",
+          "ru": "государственный"
+        },
+        {
+          "de": "die Steuer",
+          "pl": "-n",
+          "ru": "налог",
+          "note": "das Steuer — руль"
+        },
+        {
+          "de": "der Lohn",
+          "pl": "¨-e",
+          "ru": "зарплата (почасовая/рабочая)",
+          "note": "мн. ч. die Löhne"
+        },
+        {
+          "de": "der Kredit",
+          "pl": "-e",
+          "ru": "кредит"
+        },
+        {
+          "de": "das Gesetz",
+          "pl": "-e",
+          "ru": "закон"
+        },
+        {
+          "de": "bestehend",
+          "ru": "существующий"
+        },
+        {
+          "de": "einbauen",
+          "ru": "встраивать",
+          "note": "hat eingebaut; отделяемый: eingebaut in + Akk."
+        },
+        {
+          "de": "die Eigenschaft",
+          "pl": "-en",
+          "ru": "свойство, качество"
+        },
+        {
+          "de": "vorhersehbar",
+          "ru": "предсказуемый"
+        },
+        {
+          "de": "global",
+          "ru": "глобальный"
+        },
+        {
+          "de": "die Übertragbarkeit",
+          "pl": "Sg.",
+          "ru": "возможность передачи"
+        },
+        {
+          "de": "der Kontoführer",
+          "pl": "-",
+          "ru": "тот, кто ведёт счета"
+        },
+        {
+          "de": "miteinander",
+          "ru": "друг с другом"
+        },
+        {
+          "de": "konkurrieren",
+          "ru": "конкурировать",
+          "note": "hat konkurriert; mit + Dat."
+        },
+        {
+          "de": "vollständig",
+          "ru": "полностью"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Kann Geld völlig unabhängig vom Staat funktionieren?",
+          "ru": "Могут ли деньги работать совершенно независимо от государства?"
+        },
+        {
+          "de": "Meines Wissens geht das nicht.",
+          "ru": "Насколько я знаю, так не получится."
+        },
+        {
+          "de": "Genau das wollte ich vermeiden.",
+          "ru": "Именно этого я хотел избежать."
+        },
+        {
+          "de": "in welchem Ausmaß",
+          "ru": "в каком объёме"
+        },
+        {
+          "de": "zumindest einen Teil",
+          "ru": "по крайней мере часть"
+        },
+        {
+          "de": "Die Geschichte liefert selten so saubere Endspiele.",
+          "ru": "История редко даёт такие чистые развязки."
+        },
+        {
+          "de": "Diese Systeme können miteinander konkurrieren.",
+          "ru": "Эти системы могут конкурировать друг с другом."
+        }
+      ],
+      "tip": "dessen — родительный относительного местоимения (der/das): ein System, dessen Geldmenge gesteuert wird — система, чья денежная масса регулируется. «Man könnte …» — Konjunktiv II: «можно было бы». lassen + Infinitiv = заставить: etw. verschwinden lassen. «Meines Wissens» — Genitiv-оборот без предлога."
+    },
+    {
+      "title": "Wer kontrolliert Bitcoin?",
+      "ru": "Кто контролирует биткойн",
+      "words": [
+        {
+          "de": "auskommen ohne + Akk.",
+          "ru": "обходиться без",
+          "note": "ist ausgekommen; отделяемый: Ich komme ohne Auto aus. — Я обхожусь без машины."
+        },
+        {
+          "de": "kontrollieren",
+          "ru": "контролировать, проверять",
+          "note": "hat kontrolliert"
+        },
+        {
+          "de": "der Miner",
+          "pl": "-",
+          "ru": "майнер"
+        },
+        {
+          "de": "zusammenstellen",
+          "ru": "составлять, собирать",
+          "note": "hat zusammengestellt; отделяемый"
+        },
+        {
+          "de": "der Block",
+          "pl": "¨-e",
+          "ru": "блок",
+          "note": "мн. ч. die Blöcke"
+        },
+        {
+          "de": "auswählen",
+          "ru": "выбирать",
+          "note": "hat ausgewählt; отделяемый: Sie wählen aus."
+        },
+        {
+          "de": "aufnehmen",
+          "ru": "включать, принимать (в состав)",
+          "note": "hat aufgenommen; e → i: er nimmt auf"
+        },
+        {
+          "de": "der Entwickler / die Entwicklerin",
+          "pl": "- / -nen",
+          "ru": "разработчик / разработчица"
+        },
+        {
+          "de": "beeinflussen",
+          "ru": "влиять на",
+          "note": "hat beeinflusst; + Akk. без предлога"
+        },
+        {
+          "de": "die Veränderung",
+          "pl": "-en",
+          "ru": "изменение"
+        },
+        {
+          "de": "überhaupt",
+          "ru": "вообще, в принципе"
+        },
+        {
+          "de": "praktikabel",
+          "ru": "осуществимый, практичный"
+        },
+        {
+          "de": "der Betreiber",
+          "pl": "-",
+          "ru": "оператор, владелец (сервиса)"
+        },
+        {
+          "de": "der Node",
+          "pl": "-s",
+          "ru": "узел сети"
+        },
+        {
+          "de": "die Börse",
+          "pl": "-n",
+          "ru": "биржа"
+        },
+        {
+          "de": "der Verwahrer",
+          "pl": "-",
+          "ru": "хранитель, кастодиан"
+        },
+        {
+          "de": "der Zugang",
+          "pl": "¨-e",
+          "ru": "доступ",
+          "note": "мн. ч. die Zugänge; Zugang zu + Dat."
+        },
+        {
+          "de": "das Netzwerk",
+          "pl": "-e",
+          "ru": "сеть"
+        },
+        {
+          "de": "verschieden",
+          "ru": "разный, различный"
+        },
+        {
+          "de": "das Machtzentrum",
+          "pl": "-en",
+          "ru": "центр власти",
+          "note": "мн. ч. die Machtzentren"
+        },
+        {
+          "de": "gegenseitig",
+          "ru": "взаимно, друг друга"
+        },
+        {
+          "de": "begrenzen",
+          "ru": "ограничивать",
+          "note": "hat begrenzt"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wer kontrolliert Bitcoin heute tatsächlich?",
+          "ru": "Кто на самом деле контролирует биткойн сегодня?"
+        },
+        {
+          "de": "Auch Bitcoin kommt nicht ohne Menschen aus.",
+          "ru": "И биткойн не обходится без людей."
+        },
+        {
+          "de": "Sie begrenzen sich gegenseitig.",
+          "ru": "Они ограничивают друг друга."
+        }
+      ],
+      "tip": "Отделяемые приставки в конце: Miner stellen Blöcke zusammen und wählen aus. «damit» в середине предложения — «тем самым»: Entwickler beeinflussen damit, welche … Косвенный вопрос с welche — глагол в конце."
+    },
+    {
+      "title": "Bonus: Wortgeschichten",
+      "ru": "Как устроены слова",
+      "words": [
+        {
+          "de": "behandeln",
+          "ru": "be- + handeln ← die Hand: «взять в руки» — обращаться с чем-то, а потом и лечить"
+        },
+        {
+          "de": "Tauschmittel",
+          "ru": "der Tausch (обмен) + das Mittel (средство) — «средство обмена»; ср. Lebensmittel — «средство для жизни», продукты"
+        },
+        {
+          "de": "Gesellschaft",
+          "ru": "der Geselle (спутник, подмастерье: тот, кто живёт в одном Saal) + -schaft — «товарищество», отсюда и общество, и фирма (GmbH = Gesellschaft mit beschränkter Haftung)"
+        },
+        {
+          "de": "Macht",
+          "ru": "от mögen в старом значении «мочь» — родственно русскому «мочь», «мощь»"
+        },
+        {
+          "de": "gelten / Geld",
+          "ru": "одно семейство: gelten — «иметь силу, стоить», Geld — то, что «имеет цену»"
+        },
+        {
+          "de": "anerkennen (Herkunft)",
+          "ru": "an + erkennen (узнавать) — «признать», как по-русски при-знать"
+        },
+        {
+          "de": "einlösen (Herkunft)",
+          "ru": "ein + lösen (развязывать, выкупать) — «выкупить обратно» залог или обещание"
+        },
+        {
+          "de": "durchsetzen (Herkunft)",
+          "ru": "durch (сквозь) + setzen — «протолкнуть насквозь»"
+        },
+        {
+          "de": "Behauptung",
+          "ru": "от das Haupt (голова): сначала «держать как глава», потом — «отстаивать», «утверждать»"
+        },
+        {
+          "de": "grundsätzlich (Herkunft)",
+          "ru": "der Grund (основа) + der Satz (положение) — «по основному положению», в принципе"
+        },
+        {
+          "de": "Dazutun",
+          "ru": "dazu (к этому) + tun (делать) — «доделывание», вмешательство"
+        },
+        {
+          "de": "Währung",
+          "ru": "от währen (длиться, сохраняться) — «то, что держит ценность»; ср. bewähren — оправдать себя"
+        },
+        {
+          "de": "Zahlungsmittel",
+          "ru": "die Zahlung (платёж) + das Mittel (средство), как Tauschmittel"
+        },
+        {
+          "de": "betrachten",
+          "ru": "be- + trachten (стремиться, вглядываться) — «пристально смотреть», отсюда «рассматривать»"
+        },
+        {
+          "de": "Bargeld",
+          "ru": "bar (голый, наличный) + Geld — «голые» деньги, прямо в руке; bar родственно англ. bare"
+        },
+        {
+          "de": "Edelmetall",
+          "ru": "edel (благородный) + das Metall — «благородный металл»"
+        },
+        {
+          "de": "entscheiden (Herkunft)",
+          "ru": "ent- + scheiden (разделять) — «отделить» один вариант от другого"
+        },
+        {
+          "de": "überbewerten (Herkunft)",
+          "ru": "über (сверх) + bewerten (оценивать) ← der Wert — «оценить сверх меры»"
+        },
+        {
+          "de": "Drittpartei",
+          "ru": "dritt- (третий) + die Partei (сторона, партия)"
+        },
+        {
+          "de": "Offenbarung",
+          "ru": "offenbar (явный) ← offen (открытый) — «открытие», как русское от-кров-ение (раскрыть)"
+        },
+        {
+          "de": "Bedürfnis",
+          "ru": "bedürfen (нуждаться) ← dürfen (в старом смысле «нуждаться») + -nis"
+        },
+        {
+          "de": "heilig (Herkunft)",
+          "ru": "родственно heil (целый, невредимый) и англ. holy, whole — «целостный, неприкосновенный»"
+        },
+        {
+          "de": "anpassen",
+          "ru": "an + passen (подходить, как одежда) — «подогнать по размеру»"
+        },
+        {
+          "de": "Bevölkerung",
+          "ru": "be- + das Volk (народ) + -ung — «заселение народом», население"
+        },
+        {
+          "de": "Ausmaß",
+          "ru": "aus + das Maß (мера) — «вымеренный размер»"
+        },
+        {
+          "de": "vermeiden (Herkunft)",
+          "ru": "ver- + meiden (сторониться) — «обойти стороной»"
+        },
+        {
+          "de": "verschwinden (Herkunft)",
+          "ru": "ver- + schwinden (убывать, таять) — «растаять» совсем"
+        },
+        {
+          "de": "entziehen",
+          "ru": "ent- (от-) + ziehen (тянуть) — «оттянуть», отнять"
+        },
+        {
+          "de": "unabhängig",
+          "ru": "un- + abhängig (зависимый ← ab + hängen) — «ни от чего не висящий»"
+        },
+        {
+          "de": "Wachstum",
+          "ru": "wachsen (расти) + -tum (как Reichtum — богатство)"
+        },
+        {
+          "de": "vorhersehbar (Herkunft)",
+          "ru": "vorher (заранее) + sehen + -bar (можно) — «можно увидеть заранее»"
+        },
+        {
+          "de": "Eigenschaft",
+          "ru": "eigen (собственный) + -schaft — «собственное» качество вещи"
+        },
+        {
+          "de": "Endspiel",
+          "ru": "das Ende + das Spiel — «конец игры»; так называют и шахматный эндшпиль, и финал турнира"
+        },
+        {
+          "de": "Börse",
+          "ru": "от фамилии ван дер Бурсе в Брюгге: у их дома собирались купцы; само слово — «кошелёк» (лат. bursa)"
+        },
+        {
+          "de": "Zugang",
+          "ru": "zu (к) + der Gang (ход) — «подход», доступ"
+        },
+        {
+          "de": "gegenseitig (Herkunft)",
+          "ru": "gegen (против, напротив) + die Seite — «со стороны напротив», взаимно"
+        }
+      ]
+    }
+  ]
+}
